@@ -1,5 +1,10 @@
 ---
 class: Agent
+identifier:
+  - http://www.wikidata.org/entity/Q140194239
+described_by_source:
+  - "[[(Di Maro 2021)]]"
+  - "[[(Arriaga Flórez and Cerrato 2019)]]"
 instance_of:
   - "[[human]]"
 gender: "[[female]]"
@@ -19,8 +24,4 @@ catalog_identifier:
   - source: "[[Italian Women Writers]]"
     value: A0395
 present_in_work:
-identifier:
-  - http://www.wikidata.org/entity/Q140194239
-described_by_source:
-  - "[[(Di Maro 2021)]]"
 ---

@@ -1,5 +1,7 @@
 ---
 class: Organisation
+described_by_source:
+  - "[[(Yates 2010)]]"
 instance_of:
   - "[[academy]]"
 inception:
@@ -23,3 +25,4 @@ motto:
       - "[[Italian Academies Database]]"
     value: Un suono esprime
 ---
+According to [[(Yates 2010)]], a surviving manuscript held in the British Library ([Add. MS. 25596](https://searcharchives.bl.uk/catalog/032-002029930)) contains an anthology of poems from the academy.

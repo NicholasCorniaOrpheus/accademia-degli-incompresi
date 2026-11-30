@@ -1,0 +1,34 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:UeMbs2YC8zz4-9VfJeLderkiy a rdf:Statement ;
+    bf:Role adi:VWVDBDaC8szG ;
+    rdf:object adi:iPLXcCySMyFE ;
+    rdf:predicate <> ;
+    rdf:subject adi:UeMbs2YC8zz4 .
+
+adi:UeMbs2YC8zz4-RejfpJ8MPp7k a rdf:Statement ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N5705892ebad44b03bc61d2ff55ad379c" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:UeMbs2YC8zz4 ;
+    schema:datePublished "1542" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE066396> .
+
+adi:UeMbs2YC8zz4 a rdfs:Resource ;
+    rdfs:label "Il libro ottavo de la Eneide, per messer Giovanni Giustiniano" ;
+    <> adi:YZxrUHJwWF66,
+        adi:iPLXcCySMyFE,
+        "1542" ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE066396> ;
+    dcterms:title "Il libro ottauo de la Eneide, per messer Giouanni Giustiniano di Candia" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:6fEge2edFdZN ;
+    wdt:P31 adi:jyhTvZZ4D7Fy ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

@@ -1,0 +1,53 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix pdc: <http://postdata.linhd.uned.es/ontology/postdata-core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:SBzoY9f5fBJv-RGNLStNRDWkR a rdf:Statement ;
+    rdf:object adi:AJRjHTZhyZ2t ;
+    rdf:predicate <> ;
+    rdf:subject adi:SBzoY9f5fBJv ;
+    ns1:P304 "72" ;
+    ns1:P958 "Selva Triperuno. Seconda." .
+
+adi:SBzoY9f5fBJv-TMxYySWkvnFP a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:9dTpgyZubvQj ;
+    rdf:predicate <> ;
+    rdf:subject adi:SBzoY9f5fBJv .
+
+adi:SBzoY9f5fBJv a rdfs:Resource ;
+    rdfs:label "Amor, sotto'l cui Impero molte imprese" ;
+    <> adi:9dTpgyZubvQj,
+        adi:AJRjHTZhyZ2t ;
+    pdc:poeticType adi:nJ46mYz7ym9T ;
+    pdc:text """Amor, sotto'l cui Impero molte imprese
+Van senza tempo sciolte da Fortuna,
+Vide Morte su'l Carro horrenda & bruna
+Volger fra quanta gente al mondo prese.
+
+Per qual Giustitia (disse) a te si rese
+Né Papa mia, né s'e, Papessa alchuna?
+Rispose, chi col Sol fece la Luna
+Tolse contra mie Forze lor diffese.
+
+Siocco, qual sei è quel Foco (disse amore)
+C'hor Angiol'hor Demonio apparo, come
+Temprar fannosi altrui sotto mia Stella.
+
+Tu Imperatrice ai corpi sei, ma un cuore
+Benché Sospendi, non uccidi, è un nome
+Sol d'alta Fama tienti un Bagatella.""" ;
+    dc:subject adi:JY49Nv49qscR ;
+    dcterms:type "PoeticWork" ;
+    wdt:P1343 adi:EjZVxYfCQzgz ;
+    wdt:P31 adi:jAqiUUC7GsgE ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:Hy5QwauRWhPs ;
+    ns1:P2551 adi:NtX3nd34H3Wn .
+

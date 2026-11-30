@@ -23,7 +23,7 @@ depicts:
   - "[[singing]]"
 language: "[[Italian]]"
 text: |-
-  Colma di fasto, io me ne già cantando
+  COLMA di fasto, io me ne già cantando,
   Lungo un fiorito colle;
   E quasi (oh mia sciochezza,)
   Godea di questa mia frale bellezza;
@@ -32,4 +32,5 @@ text: |-
   Privo del suo vital soav'humore.
   E conobbi, che tale
   Era beltà mortale.
+pagexml: true
 ---

@@ -7,31 +7,48 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:AqJ9SsMB2qfA-6zrw32b4zLNA a rdf:Statement ;
+adi:AqJ9SsMB2qfA-MBxsZB3U4q6C a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=V4s2FyrG_yYC> ;
+    dcterms:publisher adi:WYnzTvWeVJ4e ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Nc505bc68089142158f5467ddf4e63476" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:AqJ9SsMB2qfA ;
+    schema:datePublished "1589" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE004207> .
+
+adi:AqJ9SsMB2qfA-MSUtdQZ9fDQV a rdf:Statement ;
     bf:electronicLocator <https://books.google.it/books?id=Sp8gPV-8p8gC> ;
     dcterms:publisher adi:WYnzTvWeVJ4e ;
     wdt:P291 adi:edLFhkc6mVw6 ;
-    rdf:object "Ne0614ead80c54ea88363ad849b927bce" ;
+    rdf:object "Nb54e03891d66494fa4c71e7be3ffc359" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:AqJ9SsMB2qfA ;
     schema:datePublished "1594" ;
     schema:url <https://edit16.iccu.sbn.it/titolo/CNCE004211> .
 
-adi:AqJ9SsMB2qfA-duKJNAxX5TUa a rdf:Statement ;
+adi:AqJ9SsMB2qfA-R55FVpJSpuyX a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:cZUVbSop7dAE ;
+    rdf:predicate <> ;
+    rdf:subject adi:AqJ9SsMB2qfA .
+
+adi:AqJ9SsMB2qfA-h65qYFTjRrLv a rdf:Statement ;
+    dcterms:references adi:QCDD85MFyXru ;
+    rdf:object "1578" ;
     rdf:predicate <> ;
     rdf:subject adi:AqJ9SsMB2qfA .
 
 adi:AqJ9SsMB2qfA a rdfs:Resource ;
     rdfs:label "Dell'imprese di Scipione Bargagli gentil'huomo senese" ;
     <> adi:Xtb9PGJyFnuB,
-        adi:cZUVbSop7dAE,
-        "1594" ;
+        adi:cZUVbSop7dAE ;
     dc:subject adi:L6aLzmbRvQqS,
-        adi:jvXE4XLN7yQS ;
+        adi:jvXE4XLN7yQS,
+        adi:mhxiWoDeBKmm ;
     dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE004211> ;
     dcterms:title "Dell'imprese di Scipion Bargagli gentil'huomo sanese. Alla prima parte, la seconda, e la terza nuouamente aggiunte: doue; doppo tutte l'opere cosi scritte a penna, come stampate, ch'egli potuto ha leggendo vedere di coloro, che della materia dell'imprese hanno parlato; della vera natura di quelle si ragiona" ;
     dcterms:type "Book" ;
+    wdt:P1343 adi:QCDD85MFyXru ;
     wdt:P31 adi:FoqX9WfTveaZ .
 

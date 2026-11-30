@@ -5,6 +5,7 @@ description: Princess of Salerno
 identifier:
   - http://www.wikidata.org/entity/Q15401863
 described_by_source:
+  - "[[(Arriaga Flórez and Cerrato 2019)]]"
 image:
 aliases:
 instance_of:

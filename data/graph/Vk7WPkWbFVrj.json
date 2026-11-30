@@ -7,6 +7,12 @@
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/organisation.png"
     },
     {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k",
+      "label": "(Masi 1999)",
+      "class": "BibliographicResource",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
+    },
+    {
       "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LDYcQCsKApn4",
       "label": "Pistolotti amorosi de magnifici signori Academici Pellegrini",
       "class": "Book",
@@ -17,6 +23,12 @@
       "label": "Anton Francesco Doni",
       "class": "Agent",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/A7Z8vuzCtanN",
+      "label": "Quel che più mi molesta ascondo, et taccio",
+      "class": "EmblemClass",
+      "image": ""
     },
     {
       "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7e7My82bBVVW",
@@ -52,6 +64,16 @@
   "links": [
     {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7e7My82bBVVW",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
       "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7oCzU3jd2dSu",
       "property": "instance_of"
     },
@@ -67,8 +89,13 @@
     },
     {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
-      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7e7My82bBVVW",
-      "property": "described_by_source"
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH",
+      "property": "related_to"
     },
     {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LDYcQCsKApn4",
@@ -81,9 +108,19 @@
       "property": "notable_work"
     },
     {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/A7Z8vuzCtanN",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
+      "property": "used_by"
+    },
+    {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V8Ty7arMCNQB",
       "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
       "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V8Ty7arMCNQB",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Vk7WPkWbFVrj",
+      "property": "depicts"
     },
     {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GesJzgMpvjVs",
@@ -107,13 +144,38 @@
     },
     {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH",
       "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7e7My82bBVVW",
       "property": "member_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/A7Z8vuzCtanN",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V8Ty7arMCNQB",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k",
+      "property": "described_by_source"
     },
     {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V8Ty7arMCNQB",
       "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH",
       "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V8Ty7arMCNQB",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7oCzU3jd2dSu",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/V8Ty7arMCNQB",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GUEpgrvfW73k",
+      "property": "related_to"
     },
     {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GesJzgMpvjVs",

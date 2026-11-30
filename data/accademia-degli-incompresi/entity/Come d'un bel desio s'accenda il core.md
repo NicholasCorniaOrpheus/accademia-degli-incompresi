@@ -42,4 +42,5 @@ text: |-
   Mentre per prender l'alme, inesca gli hami,
   E d'amaro coperti, e di dolcezza.
 language: "[[Italian]]"
+pagexml: true
 ---

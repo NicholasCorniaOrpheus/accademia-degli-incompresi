@@ -1,0 +1,41 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:QJBJKfqXctZg-Zt8iJqe5rKyA a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:NTXVtd24wHkv ;
+    rdf:predicate <> ;
+    rdf:subject adi:QJBJKfqXctZg .
+
+adi:QJBJKfqXctZg-b4YyzGqDnr4v a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=BR0btZiCf9sC> ;
+    dcterms:publisher adi:4FVNQkPWfK4J ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N8842e81e12044920b9d3bdd5858c5f59" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:QJBJKfqXctZg ;
+    schema:datePublished "1548" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE026079> .
+
+adi:QJBJKfqXctZg a rdfs:Resource ;
+    rdfs:label "Sermoni funebri de vari autori nella morte de diversi animali" ;
+    <> adi:NTXVtd24wHkv,
+        "1548" ;
+    dc:subject adi:EAJhF5MxB36o,
+        adi:bz2ZiUr2xdwm,
+        adi:iWMn6FHJ2W74 ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE026079> ;
+    dcterms:title "Sermoni funebri de uari authori nella morte de diuersi animali" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:PuqZe83dC98B ;
+    wdt:P31 adi:EAJhF5MxB36o ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:NRGRu3F3dpBh .
+

@@ -6,21 +6,21 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:CPJfWX96XBVZ-BxuNcauicHDd a rdf:Statement ;
+adi:CPJfWX96XBVZ-7cZcKodnToSA a rdf:Statement ;
+    bf:Note "Attributed to Torquato Tasso" ;
+    wdt:P291 adi:64m48iDXC7Fc ;
+    rdf:object "N3e0b1cca84c9488ab68d4a051684a73f" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:CPJfWX96XBVZ ;
+    schema:datePublished "1587" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE071587> .
+
+adi:CPJfWX96XBVZ-Qcf6keBQSw9w a rdf:Statement ;
     bf:Note "According to (Ferrone 2021)." ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:fAxhyN56E2tA ;
     rdf:predicate <> ;
     rdf:subject adi:CPJfWX96XBVZ .
-
-adi:CPJfWX96XBVZ-h4ZzqXLz7qtv a rdf:Statement ;
-    bf:Note "Attributed to Torquato Tasso" ;
-    wdt:P291 adi:64m48iDXC7Fc ;
-    rdf:object "Nc86832ade7dd4b199e8b83b78ccdf7e3" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:CPJfWX96XBVZ ;
-    schema:datePublished "1587" ;
-    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE071587> .
 
 adi:CPJfWX96XBVZ a rdfs:Resource ;
     rdfs:label "La Gismonda, tragedia del signor Torquato Tasso" ;

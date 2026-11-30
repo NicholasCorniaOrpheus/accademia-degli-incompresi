@@ -27,6 +27,7 @@ contributor:
 subject:
   - "[[game]]"
   - "[[satire]]"
+  - "[[fun]]"
 based_on:
 catalog_identifier:
 has_part:

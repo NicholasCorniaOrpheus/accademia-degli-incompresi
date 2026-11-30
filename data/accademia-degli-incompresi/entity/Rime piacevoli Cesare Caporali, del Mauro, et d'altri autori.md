@@ -34,6 +34,7 @@ contributor:
   - role: "[[author]]"
     value: "[[Filippo Alberti]]"
 subject:
+  - "[[fun]]"
 based_on:
 catalog_identifier:
 has_part:

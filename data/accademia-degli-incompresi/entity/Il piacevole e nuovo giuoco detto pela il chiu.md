@@ -31,6 +31,7 @@ contributor:
 subject:
   - "[[game]]"
   - "[[parlour game]]"
+  - "[[fun]]"
 based_on:
 catalog_identifier:
 has_part:

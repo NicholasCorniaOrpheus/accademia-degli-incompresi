@@ -2,38 +2,43 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:V8Ty7arMCNQB-9SYnwfCWJQnr a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:FMajZAbtZyLH ;
-    rdf:predicate <> ;
-    rdf:subject adi:V8Ty7arMCNQB .
-
-adi:V8Ty7arMCNQB-MJ8BZ8Ag5Hq5 a rdf:Statement ;
+adi:V8Ty7arMCNQB-GK2mqrnBh8uP a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10163838> ;
     bf:heldBy adi:7zL92j8iLfbj ;
     dcterms:publisher adi:KL2a3Eox62dw ;
     wdt:P291 adi:edLFhkc6mVw6 ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10163838/manifest> ;
-    rdf:object "N021f47a4f234463a9c0b3facee2fdddc" ;
+    rdf:object "N62c6c526a2b1412aba76e2123c3676cd" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:V8Ty7arMCNQB ;
     schema:datePublished "1552" ;
     schema:url <https://edit16.iccu.sbn.it/titolo/CNCE017692> .
+
+adi:V8Ty7arMCNQB-btHnMuHm3Lr8 a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:FMajZAbtZyLH ;
+    rdf:predicate <> ;
+    rdf:subject adi:V8Ty7arMCNQB .
 
 adi:V8Ty7arMCNQB a rdfs:Resource ;
     rdfs:label "I marmi del Doni, academico peregrino" ;
     <> adi:FMajZAbtZyLH,
         adi:Vk7WPkWbFVrj,
         "1552" ;
-    dc:subject adi:YkLpQdSon2Ra ;
+    dc:subject adi:3FmSxcCP5CUS,
+        adi:7oCzU3jd2dSu,
+        adi:YkLpQdSon2Ra ;
     dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE017692> ;
     dcterms:title "I marmi del Doni, academico peregrino" ;
     dcterms:type "Book" ;
-    wdt:P1343 adi:VQNC7fJmPEqj,
-        adi:d9pgcDgcFKzn .
+    wdt:P1343 adi:GUEpgrvfW73k,
+        adi:VQNC7fJmPEqj,
+        adi:d9pgcDgcFKzn ;
+    ns1:P180 adi:Vk7WPkWbFVrj .
 

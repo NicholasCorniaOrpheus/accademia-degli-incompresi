@@ -6,6 +6,7 @@ identifier:
   - http://www.wikidata.org/entity/Q601844
 described_by_source:
   - "[[(Girotto 2017)]]"
+  - "[[(Masi 1999)]]"
 image:
 aliases:
 instance_of:

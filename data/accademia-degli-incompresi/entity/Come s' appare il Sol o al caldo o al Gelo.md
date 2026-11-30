@@ -33,9 +33,9 @@ depicts:
   - "[[woman]]"
 language: "[[Italian]]"
 text: |-
-  Come s' appare il Sol o al caldo o al Gelo
+  COME s'appare il Sol o al caldo o al Gelo
   Ogni stella al suo lume oscura riede
-  Così s' ingegno è in me subito cede
+  Così s'ingegno è in me subito cede
   Al vostro ingegno, ond'io vaneggio, e gelo,
 
   E se la vostra caritade, e'l zelo
@@ -50,4 +50,5 @@ text: |-
   Non caduca beltà che vile ancella
   E del Tempo, e convien che passi o caggia
   Ma lodinsi del ciel l' eterne, e sante.
+pagexml: true
 ---

@@ -34,11 +34,12 @@ language:
   - "[[Italian]]"
 text: |-
   Come di voi più bella
-  Non è, né fu, né fia
+  Non è, non fu, né fia
   Donna mortal giamai
   Così la fiamma mia
-  È senza pari anch'ella;
+  È senza paro anch'ella;
   Ma più seriano assai
   Queste due cose extreme,
   Se fosser note, e ben d'accordo insieme.
+pagexml: true
 ---

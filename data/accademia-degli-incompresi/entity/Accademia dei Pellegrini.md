@@ -1,5 +1,9 @@
 ---
 class: Organisation
+description: Fictional academy created by Anton Francesco Doni
+described_by_source:
+  - "[[(Girotto 2017)]]"
+  - "[[(Masi 1999)]]"
 instance_of:
   - "[[academia fictiva]]"
 inception:
@@ -12,7 +16,5 @@ member:
     value: "[[Anton Francesco Doni]]"
 interested_in:
 notable_work:
-description: Fictional academy created by Anton Francesco Doni
-described_by_source:
-  - "[[(Girotto 2017)]]"
 ---
+According to [[(Masi 1999)]], the only 16th-century sources for the academy are fabrications of [[Anton Francesco Doni]] himself.

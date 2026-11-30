@@ -1,0 +1,54 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix pdc: <http://postdata.linhd.uned.es/ontology/postdata-core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:9zs6ZRx2wR47-dp2xMXcc9frX a rdf:Statement ;
+    bf:Role adi:CgtXMynJGovX ;
+    rdf:object adi:6LDvuQUqvMA5 ;
+    rdf:predicate <> ;
+    rdf:subject adi:9zs6ZRx2wR47 .
+
+adi:9zs6ZRx2wR47-euzw6gnMqQRp a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:4qz9ARSJbUuJ ;
+    rdf:predicate <> ;
+    rdf:subject adi:9zs6ZRx2wR47 .
+
+adi:9zs6ZRx2wR47-jof2CL5VKrxF a rdf:Statement ;
+    rdf:object adi:MUzXCQRBaVpr ;
+    rdf:predicate <> ;
+    rdf:subject adi:9zs6ZRx2wR47 ;
+    ns1:P304 "47" ;
+    ns1:P958 "Canto XX. All'Illustr. Donna Isabella Colonna, Principessa di Salmona" .
+
+adi:9zs6ZRx2wR47 a rdfs:Resource ;
+    rdfs:label "Fra quante io sento in questa parte, e in quella" ;
+    <> adi:4qz9ARSJbUuJ,
+        adi:6LDvuQUqvMA5,
+        adi:MUzXCQRBaVpr ;
+    pdc:poeticType adi:JdCmvSXCtJKC ;
+    pdc:text """Fra quante io sento in questa parte,  e in quella
+Donne famose in arme & in costumi
+E ancor di quanto il mondo mi favella
+Non spero di trovar sì chiari lumi
+Come l'altera mia Donna Isabella,
+Che va spargendo di virtude i fiumi,
+La qual si fatto ha in me del suo valore
+Che mille volte il dì m'assalta il core.""" ;
+    dc:subject adi:jSo2wG8h9SDa,
+        adi:ndYmAKz88N5Q ;
+    dcterms:type "PoeticWork" ;
+    wdt:P1343 adi:jJwrurFkZ3Gu ;
+    wdt:P31 adi:jAqiUUC7GsgE ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:6BBaDBmJsxxj,
+        adi:6LDvuQUqvMA5,
+        adi:LBUMoVayqW8X ;
+    ns1:P2551 adi:NtX3nd34H3Wn .
+

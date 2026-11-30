@@ -1,0 +1,11 @@
+title = "Amorosa mia Clori"
+madrigal_book = "Libro terzo de madrigali a cinque voci di Santi Orlandi"
+year = "1605"
+composer = "Santi Orlandi"
+publisher="Angelo Gardano"
+poet = "Isabella Andreini"
+collection = "Rime d'Isabella Andreini padovana comica Gelosa"
+annotator = "Nicholas Cornia, A Whirlpool of Imaginary Sounds project at Orpheus Instituut"
+incipit = "A"
+page_size = #20
+orientation = #'portrait

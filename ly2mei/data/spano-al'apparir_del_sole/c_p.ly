@@ -1,4 +1,4 @@
-% Alto Part
+% Canto Part
 
 \version "2.24"
 \language "english"
@@ -12,9 +12,9 @@
 #(set-global-staff-size page_size)
 
 
-voiceName = \markup{\bold "Alto"}
-voiceMusic = \include "./a_music_p.ly"
-voiceLyrics = \include "./a_lyrics_p.ly"
+voiceName = \markup{\bold "Canto"}
+voiceMusic = \include "./c_music_p.ly"
+voiceLyrics = \include "./c_lyrics_p.ly"
   
 \include "../part_template_p.ly"
 

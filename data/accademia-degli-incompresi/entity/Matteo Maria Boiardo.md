@@ -6,6 +6,7 @@ identifier:
   - http://www.wikidata.org/entity/Q319557
 described_by_source:
   - "[[(Nadin 2023)]]"
+  - "[[(Baldi 2008)]]"
 image:
 aliases:
 instance_of:

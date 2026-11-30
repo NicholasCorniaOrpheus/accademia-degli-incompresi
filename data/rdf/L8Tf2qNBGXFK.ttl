@@ -6,21 +6,21 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:L8Tf2qNBGXFK-Y7rm84Svc7Ku a rdf:Statement ;
+adi:L8Tf2qNBGXFK-B5vAEKZYXzdB a rdf:Statement ;
+    dcterms:references adi:PXXpcDi5cmLa ;
+    rdf:object adi:GdXWhx79h26y ;
+    rdf:predicate <> ;
+    rdf:subject adi:L8Tf2qNBGXFK .
+
+adi:L8Tf2qNBGXFK-G74CP3g6hsHZ a rdf:Statement ;
     bf:heldBy adi:Mefkw2MRET3J ;
     rdf:object "A0395" ;
     rdf:predicate <> ;
     rdf:subject adi:L8Tf2qNBGXFK .
 
-adi:L8Tf2qNBGXFK-d5iH5Q7Nicsx a rdf:Statement ;
+adi:L8Tf2qNBGXFK-dmS6dDMqou7Y a rdf:Statement ;
     dcterms:references adi:PXXpcDi5cmLa ;
     rdf:object adi:DZKAs4KqUG7k ;
-    rdf:predicate <> ;
-    rdf:subject adi:L8Tf2qNBGXFK .
-
-adi:L8Tf2qNBGXFK-dPyNa4pN7JCQ a rdf:Statement ;
-    dcterms:references adi:PXXpcDi5cmLa ;
-    rdf:object adi:GdXWhx79h26y ;
     rdf:predicate <> ;
     rdf:subject adi:L8Tf2qNBGXFK .
 
@@ -30,7 +30,8 @@ adi:L8Tf2qNBGXFK a rdfs:Resource ;
         adi:GdXWhx79h26y ;
     dcterms:identifier <http://www.wikidata.org/entity/Q140194239> ;
     dcterms:type "Agent" ;
-    wdt:P1343 adi:PXXpcDi5cmLa ;
+    wdt:P1343 adi:PXXpcDi5cmLa,
+        adi:jJwrurFkZ3Gu ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     schema:gender adi:5qUeD9fGUy8s .
 

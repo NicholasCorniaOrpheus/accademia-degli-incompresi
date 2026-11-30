@@ -1,0 +1,49 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:oUhqFssXxpZs-5nacFVi2pwT8 a rdf:Statement ;
+    bf:Note "Revised version after censorship by Church authorities." ;
+    dcterms:publisher adi:527VzaXr8x3y ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Nab294f82e11f4bbda982466e9c669fa1" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:oUhqFssXxpZs ;
+    schema:datePublished "1590" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE079848> .
+
+adi:oUhqFssXxpZs-JVm2inCpL6qY a rdf:Statement ;
+    bf:electronicLocator <https://books.google.be/books?id=D6xkAAAAcAAJ> ;
+    dcterms:publisher adi:TVEEJFSfFJbz ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N870dc105b49f4d3ebc5675c4f7072426" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:oUhqFssXxpZs ;
+    schema:datePublished "1539" .
+
+adi:oUhqFssXxpZs-TSsQyuJgUVmv a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:FT6sXinVSifo ;
+    rdf:predicate <> ;
+    rdf:subject adi:oUhqFssXxpZs .
+
+adi:oUhqFssXxpZs a rdfs:Resource ;
+    rdfs:label "Dialogi piacevoli di m. Niccolò Franco" ;
+    <> adi:FT6sXinVSifo,
+        "1539" ;
+    dc:description "The original version was censored by the Church authorities, leading to a revised version in 1590." ;
+    dc:subject adi:FkFdveN9Jpbm,
+        adi:NiTWoVWgRtNj,
+        adi:j8F7sYkZ7VeG ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE019813> ;
+    dcterms:title "Dialogi piaceuoli di m. Nicolo Franco" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:PuqZe83dC98B ;
+    wdt:P31 adi:3FmSxcCP5CUS ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

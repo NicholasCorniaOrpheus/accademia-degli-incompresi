@@ -1,4 +1,4 @@
-% Quinto Part
+% Tenore Part
 
 \version "2.24"
 \language "english"
@@ -12,9 +12,9 @@
 #(set-global-staff-size page_size)
 
 
-voiceName = \markup{\bold "Quinto"}
-voiceMusic = \include "./q_music_p.ly"
-voiceLyrics = \include "./q_lyrics_p.ly"
+voiceName = \markup{\bold "Tenore"}
+voiceMusic = \include "./t_music_p.ly"
+voiceLyrics = \include "./t_lyrics_p.ly"
   
 \include "../part_template_p.ly"
 

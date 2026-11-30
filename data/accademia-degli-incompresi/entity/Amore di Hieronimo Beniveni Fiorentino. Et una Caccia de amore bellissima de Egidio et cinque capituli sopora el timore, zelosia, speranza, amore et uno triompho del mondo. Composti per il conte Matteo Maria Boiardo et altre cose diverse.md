@@ -6,6 +6,7 @@ identifier:
   - https://edit16.iccu.sbn.it/titolo/CNCE005326
 described_by_source:
   - "[[(Nadin 2023)]]"
+  - "[[(Baldi 2008)]]"
 image:
 aliases:
   - Cinque capituli bellissimi sopra il Timore, Gelosia, Speranza, Amore

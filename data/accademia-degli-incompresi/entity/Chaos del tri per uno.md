@@ -5,6 +5,7 @@ description:
 identifier:
   - https://edit16.iccu.sbn.it/titolo/CNCE019365
 described_by_source:
+  - "[[(Baldi 2008)]]"
 image:
 aliases:
 instance_of:

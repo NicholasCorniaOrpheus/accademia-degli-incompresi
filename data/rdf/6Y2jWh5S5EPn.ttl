@@ -8,21 +8,21 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:6Y2jWh5S5EPn-7Ecq4UnJL4Lt a rdf:Statement ;
+adi:6Y2jWh5S5EPn-6Zkysn5KmjW3 a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=QJurkFanxcQC> ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N747ed07e00e6494a932dc88dd347a5c1" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:6Y2jWh5S5EPn ;
+    schema:datePublished "1532" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE005326> .
+
+adi:6Y2jWh5S5EPn-FKqDjvJUwdSR a rdf:Statement ;
     bf:Note "The five capitoli on tarots are usually attributed to Boiardo." ;
     bf:Role adi:CgtXMynJGovX ;
     rdf:object adi:aU3N3iijR5wt ;
     rdf:predicate <> ;
     rdf:subject adi:6Y2jWh5S5EPn .
-
-adi:6Y2jWh5S5EPn-GTe2TSsbyPLJ a rdf:Statement ;
-    bf:electronicLocator <https://books.google.it/books?id=QJurkFanxcQC> ;
-    wdt:P291 adi:edLFhkc6mVw6 ;
-    rdf:object "N53991bf38e604b2bbb9ba407ab6fcfcb" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:6Y2jWh5S5EPn ;
-    schema:datePublished "1532" ;
-    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE005326> .
 
 adi:6Y2jWh5S5EPn a rdfs:Resource ;
     rdfs:label "Amore di Hieronimo Beniveni Fiorentino. Et una Caccia de amore bellissima de Egidio et cinque capituli sopora el timore, zelosia, speranza, amore et uno triompho del mondo. Composti per il conte Matteo Maria Boiardo et altre cose diverse" ;
@@ -32,7 +32,8 @@ adi:6Y2jWh5S5EPn a rdfs:Resource ;
     dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE005326> ;
     dcterms:title "Amore di Hieronimo Beniueni Fiorentino, ... Et una Caccia de amore bellissima de Egidio et cinque capituli sopora el timore, zelosia, speranza, amore et uno triompho del mondo. Composti per il conte Matteo Maria Boiardo et altre cose diuerse" ;
     dcterms:type "Book" ;
-    wdt:P1343 adi:na5s76uYFKap ;
+    wdt:P1343 adi:EjZVxYfCQzgz,
+        adi:na5s76uYFKap ;
     wdt:P31 adi:2jTZtcMb8cpv ;
     wdt:P870 adi:Rpi7M9nmjho7 ;
     skos:altLabel "Cinque capitoli bellissimi",

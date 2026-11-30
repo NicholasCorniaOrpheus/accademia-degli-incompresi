@@ -7,6 +7,7 @@ identifier:
 described_by_source:
   - "[[(Cox 2020)]]"
   - "[[(Di Maro 2021)]]"
+  - "[[(Arriaga Flórez and Cerrato 2019)]]"
 image:
 aliases:
 instance_of:
@@ -19,6 +20,7 @@ member_of:
     start_date: 1550
     reference:
       - "[[(Cox 2020)]]"
+      - "[[(Arriaga Flórez and Cerrato 2019)]]"
 occupation:
   - value: "[[poet]]"
 related_to:

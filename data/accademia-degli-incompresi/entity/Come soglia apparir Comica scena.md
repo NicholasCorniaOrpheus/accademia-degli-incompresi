@@ -34,13 +34,13 @@ depicts:
 language:
   - "[[Italian]]"
 text: |-
-  Come soglia apparir Comica scena,
+  COme soglia apparir Comica scena,
   O con tema, e piacer Tragico Marte,
   Come diletto apporti in altra parte
   Rustico suon di boscareccia avena,
 
   Con chiari esempi, e con faconda vena
-  Flavio, hor n’insegni, e scopri in poche carte
+  FLAVIO, hor n'insegni, e scopri in poche carte
   Alto valor, somma virtù, grand’arte,
   Ond'è tua nobil mente adorna, e piena.
 
@@ -51,4 +51,5 @@ text: |-
   E se prima n’andar Febo, & Amore,
   Per l’altrui ingegno alteri, hor del tuo stile
   Han trionfo più bel, gloria maggiore.
+pagexml: true
 ---

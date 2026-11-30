@@ -43,6 +43,10 @@ interested_in:
   - "[[theater]]"
 notable_work:
 motto:
+  - reference:
+      - "[[(Yates 2010)]]"
+    value: Meliora latent
+    note: The better things are hidden
   - value: Sapiens dominabitur astris
     reference:
       - "[[(Pallini 2020)]]"

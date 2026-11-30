@@ -80,5 +80,6 @@ text: |-
   Che sarian que'rai lucenti
   Sì possenti,
   Che d'amor meco arderesti.
+pagexml: true
 ---
 

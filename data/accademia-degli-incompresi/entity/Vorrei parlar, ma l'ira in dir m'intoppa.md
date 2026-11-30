@@ -1,12 +1,14 @@
 ---
 class: PoeticWork
+described_by_source:
+  - "[[(Arriaga Flórez and Cerrato 2019)]]"
 instance_of:
   - "[[poem]]"
 contributor:
   - role: "[[author]]"
     value: "[[Laura Terracina]]"
 part_of:
-  - section: Canto IV. Chi nemico è di donna in altro ha cura.
+  - section: Canto V. Chi nemico è di donna in altro ha cura.
     pages: 12
     value: "[[Discorso sopra tutti li primi canti d'Orlando Furioso]]"
 local_asset_path: ./assets/poems/vorrei_parlar,_ma_l'ira_in_dir_m'intoppa

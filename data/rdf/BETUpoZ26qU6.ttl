@@ -8,44 +8,44 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:BETUpoZ26qU6-8SrsCRQghEXF a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:nLnJUmUZxJCb ;
-    rdf:predicate <> ;
-    rdf:subject adi:BETUpoZ26qU6 .
+adi:BETUpoZ26qU6-5jzFa4Dy9pBE a rdf:Statement ;
+    bf:electronicLocator <https://sourcelibrary.org/book/somniorum-synesiorum-libri-iv-cardano/page/69906328ef12272ffdc8f9de> ;
+    bf:heldBy adi:SAbJgKrWpRYN ;
+    wdt:P291 adi:GXmdjoywbRyy ;
+    rdf:object "Ne2c95ec7fc7b489981bf81c6cbd1e0de" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:BETUpoZ26qU6 ;
+    schema:datePublished "1585" .
 
-adi:BETUpoZ26qU6-CnFhzHatCBeG a rdf:Statement ;
+adi:BETUpoZ26qU6-AhBADyS5HZR3 a rdf:Statement ;
     bf:Note "Volume 1" ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb11220889> ;
     bf:heldBy adi:7zL92j8iLfbj ;
     wdt:P291 adi:GXmdjoywbRyy ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11220889/manifest> ;
-    rdf:object "N1e3ae041592249aabcfc5ae24beef6a8" ;
+    rdf:object "N9892c1cb552445e18efd9d81e095b946" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:BETUpoZ26qU6 ;
     schema:datePublished "1562" ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb11220889> .
 
-adi:BETUpoZ26qU6-LwpPGurykkQg a rdf:Statement ;
-    bf:electronicLocator <https://sourcelibrary.org/book/somniorum-synesiorum-libri-iv-cardano/page/69906328ef12272ffdc8f9de> ;
-    bf:heldBy adi:SAbJgKrWpRYN ;
-    wdt:P291 adi:GXmdjoywbRyy ;
-    rdf:object "N2369d55953704d83974bce2b317b6a29" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:BETUpoZ26qU6 ;
-    schema:datePublished "1585" .
-
-adi:BETUpoZ26qU6-m98ehLADpu5d a rdf:Statement ;
+adi:BETUpoZ26qU6-KnYWKaeDMjVL a rdf:Statement ;
     bf:Note "Volume 2" ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb11220890> ;
     bf:heldBy adi:7zL92j8iLfbj ;
     wdt:P291 adi:GXmdjoywbRyy ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11220890/manifest> ;
-    rdf:object "N9ff7fc37bae14f118917e287603e78c8" ;
+    rdf:object "N8f50406fff284046b7b6560c9d75cff6" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:BETUpoZ26qU6 ;
     schema:datePublished "1562" ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb11220889> .
+
+adi:BETUpoZ26qU6-hyiHjtEbpJj6 a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:nLnJUmUZxJCb ;
+    rdf:predicate <> ;
+    rdf:subject adi:BETUpoZ26qU6 .
 
 adi:BETUpoZ26qU6 a rdfs:Resource ;
     rdfs:label "Somniorum synesiorum, omnis generis insomina explicantes Libri IIII" ;

@@ -4,6 +4,7 @@ label:
 description:
 identifier:
 described_by_source:
+  - "[[(Yates 2010)]]"
 image:
 aliases:
 instance_of:

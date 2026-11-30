@@ -1,0 +1,49 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:2Qf9egEwymi9-G2xapGANq77v a rdf:Statement ;
+    bf:Note "The \"dialogo della stampa\" is related to a similar text from Doni's Marmi." ;
+    dcterms:references adi:d9pgcDgcFKzn ;
+    rdf:object adi:V8Ty7arMCNQB ;
+    rdf:predicate <> ;
+    rdf:subject adi:2Qf9egEwymi9 .
+
+adi:2Qf9egEwymi9-c4Ucr3oyfk5W a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:fXijNpAr5BvS ;
+    rdf:predicate <> ;
+    rdf:subject adi:2Qf9egEwymi9 .
+
+adi:2Qf9egEwymi9-jfx2fsR66cgQ a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=PAfWYnkNPIIC> ;
+    dcterms:publisher adi:4FVNQkPWfK4J ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N3bad90586df240759347476189b2ca40" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:2Qf9egEwymi9 ;
+    schema:datePublished "1562" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE017560> .
+
+adi:2Qf9egEwymi9 a rdfs:Resource ;
+    rdfs:label "Dialoghi di m. Lodovico Domenichi" ;
+    <> adi:V8Ty7arMCNQB,
+        adi:fXijNpAr5BvS,
+        "1562" ;
+    dc:subject adi:9XkyVfBG5hTX,
+        adi:L6aLzmbRvQqS,
+        adi:YkLpQdSon2Ra,
+        adi:fqNyvp8swvbU,
+        adi:i6aLsHeCyDtH ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE017560> ;
+    dcterms:title "Dialoghi di m. Lodouico Domenichi; cioè, d'amore, della uera nobiltà, de' rimedi d'amore, dell'imprese, dell'amor fraterno, della corte, della fortuna, et della stampa" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:7RXqy7fe5aHQ ;
+    wdt:P31 adi:3FmSxcCP5CUS ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

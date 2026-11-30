@@ -33,7 +33,7 @@ language:
   - "[[Italian]]"
 text: |-
   Come potrò narrarvi il dolor mio
-  Donna, se innanzi al vostro almo conspetto
+  Donna, se inanzi al vostro almo conspetto
   Provo sì gran diletto,
   Ch'ogni cosa di me pongo in oblio?
 
@@ -43,4 +43,5 @@ text: |-
   Perché non provedete,
   O ch'io non provi quel martir assente;
   O che mai sempre a voi resti presente?
+pagexml: true
 ---

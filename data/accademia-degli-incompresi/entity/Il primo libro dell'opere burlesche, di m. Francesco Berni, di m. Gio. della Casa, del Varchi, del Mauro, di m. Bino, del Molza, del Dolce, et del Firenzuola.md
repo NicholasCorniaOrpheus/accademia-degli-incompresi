@@ -4,6 +4,7 @@ identifier:
   - https://edit16.iccu.sbn.it/titolo/CNCE005545
 described_by_source:
   - "[[(Chiummo 2020)]]"
+  - "[[(Gigliucci 1999)]]"
 instance_of:
   - "[[poetry collection]]"
 title: Il primo libro dell'opere burlesche, di m. Francesco Berni, di m. Gio. della Casa, del Varchi, del Mauro, di m. Bino, del Molza, del Dolce, et del Firenzuola, ricorretto, et con diligenza ristampato
@@ -24,6 +25,8 @@ has_version:
     publication_date: 1548
     publisher: "[[Bernardo Giunti]]"
 contributor:
+  - role: "[[editor]]"
+    value: "[[Lodovico Domenichi]]"
   - role: "[[author]]"
     value: "[[Giovanni della Casa]]"
   - role: "[[author]]"

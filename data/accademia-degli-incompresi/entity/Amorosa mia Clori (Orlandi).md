@@ -22,4 +22,5 @@ based_on:
   - value: "[[Amorosa mia Clori]]"
 derivative_work:
 text:
+digitized: true
 ---

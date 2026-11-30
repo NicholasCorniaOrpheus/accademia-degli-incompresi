@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:FMajZAbtZyLH-3hXWetU7uKD9 a rdf:Statement ;
-    rdf:object adi:XA5ekHU5qVb9 ;
-    rdf:predicate <> ;
-    rdf:subject adi:FMajZAbtZyLH ;
-    schema:endDate "1544" ;
-    schema:startDate "1543" .
-
-adi:FMajZAbtZyLH-GytR83p48WBn a rdf:Statement ;
-    bf:heldBy adi:ax9MhV3Kc6At ;
-    rdf:object "15698" ;
-    rdf:predicate <> ;
-    rdf:subject adi:FMajZAbtZyLH .
-
-adi:FMajZAbtZyLH-frgD3ZtgCNdD a rdf:Statement ;
+adi:FMajZAbtZyLH-39oDn6mhYDUm a rdf:Statement ;
     dcterms:references adi:7e7My82bBVVW ;
     rdf:object adi:c6tG7gLtkLB4 ;
     rdf:predicate <> ;
     rdf:subject adi:FMajZAbtZyLH ;
     schema:endDate "1546" ;
     schema:startDate "1545" .
+
+adi:FMajZAbtZyLH-5KgGrfJhXw3o a rdf:Statement ;
+    rdf:object adi:XA5ekHU5qVb9 ;
+    rdf:predicate <> ;
+    rdf:subject adi:FMajZAbtZyLH ;
+    schema:endDate "1544" ;
+    schema:startDate "1543" .
+
+adi:FMajZAbtZyLH-98S77mBzp9Et a rdf:Statement ;
+    bf:heldBy adi:ax9MhV3Kc6At ;
+    rdf:object "15698" ;
+    rdf:predicate <> ;
+    rdf:subject adi:FMajZAbtZyLH .
 
 adi:FMajZAbtZyLH a rdfs:Resource ;
     rdfs:label "Anton Francesco Doni" ;
@@ -39,7 +39,8 @@ adi:FMajZAbtZyLH a rdfs:Resource ;
         adi:noRgAWmjYV8o ;
     dcterms:identifier ns1:Q601844 ;
     dcterms:type "Agent" ;
-    wdt:P1343 adi:7e7My82bBVVW ;
+    wdt:P1343 adi:7e7My82bBVVW,
+        adi:GUEpgrvfW73k ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     ns1:P800 adi:Vk7WPkWbFVrj ;
     schema:gender adi:8UjQ7UabobgD .

@@ -43,6 +43,12 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Frane_Petric.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
     },
     {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5eYjvRufTE2z",
+      "label": "Tu ne dirai, e farai tante, e tante",
+      "class": "PoeticWork",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png"
+    },
+    {
       "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FT6sXinVSifo",
       "label": "Niccolò Franco",
       "class": "Agent",
@@ -51,6 +57,12 @@
     {
       "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Lb9QYViRewZ3",
       "label": "Ottavio Tronsarelli",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iPLXcCySMyFE",
+      "label": "Giovanni Giustiniani",
       "class": "Agent",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
     },
@@ -93,6 +105,11 @@
       "property": "related_to"
     },
     {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5eYjvRufTE2z",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UzEyumEQp7s2",
+      "property": "subject"
+    },
+    {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FT6sXinVSifo",
       "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UzEyumEQp7s2",
       "property": "related_to"
@@ -103,12 +120,32 @@
       "property": "related_to"
     },
     {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iPLXcCySMyFE",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UzEyumEQp7s2",
+      "property": "related_to"
+    },
+    {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr",
       "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/UzEyumEQp7s2",
       "property": "related_to"
     },
     {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5eYjvRufTE2z",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/5eYjvRufTE2z",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr",
+      "property": "depicts"
+    },
+    {
       "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FT6sXinVSifo",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iPLXcCySMyFE",
       "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YXSurDyNHSdr",
       "property": "related_to"
     }

@@ -1,0 +1,46 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:Wq6SXmQZyxQo-6pQqs7EzMN7s a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=Ap7ySzuQyQEC> ;
+    dcterms:publisher adi:4FVNQkPWfK4J ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Ne88a5c8dbfaf4def94436821463c04c0" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:Wq6SXmQZyxQo ;
+    schema:datePublished "1545" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE017330> .
+
+adi:Wq6SXmQZyxQo-97eiDozJCDam a rdf:Statement ;
+    dcterms:references adi:6fEge2edFdZN ;
+    rdf:object adi:4ZncTgXszHo4 ;
+    rdf:predicate <> ;
+    rdf:subject adi:Wq6SXmQZyxQo .
+
+adi:Wq6SXmQZyxQo-iouYjxS5aNJG a rdf:Statement ;
+    bf:Note "According to (Romano 1999), Dolce translated the writings of Juan Luis Vives without crediting him, or his Italian translator Giovanni Giustiniani." ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:RE3XAqvEyiZM ;
+    rdf:predicate <> ;
+    rdf:subject adi:Wq6SXmQZyxQo .
+
+adi:Wq6SXmQZyxQo a rdfs:Resource ;
+    rdfs:label "Dialogo di m. Lodovico Dolce della institution delle donne" ;
+    <> adi:4ZncTgXszHo4,
+        adi:RE3XAqvEyiZM,
+        "1545" ;
+    dc:subject adi:3FmSxcCP5CUS,
+        adi:jSo2wG8h9SDa ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE017330> ;
+    dcterms:title "Dialogo di m. Lodouico Dolce della institution delle donne, secondo li tre stati, che cadono nella vita humana" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:6fEge2edFdZN ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

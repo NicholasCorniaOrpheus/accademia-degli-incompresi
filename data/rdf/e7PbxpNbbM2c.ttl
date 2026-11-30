@@ -9,47 +9,47 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:e7PbxpNbbM2c-9wx9EPRL43o4 a rdf:Statement ;
+adi:e7PbxpNbbM2c-B2b3hfKffdhT a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:F5twPYgd9Q3X ;
+    rdf:predicate <> ;
+    rdf:subject adi:e7PbxpNbbM2c .
+
+adi:e7PbxpNbbM2c-CoWjL2pGx5cv a rdf:Statement ;
+    dcterms:publisher adi:mzVqud2uGYeD ;
+    wdt:P291 adi:2ndYJApSi6Xm,
+        adi:64m48iDXC7Fc ;
+    rdf:object "N0b70445ec4db409cacf2348700364254" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:e7PbxpNbbM2c ;
+    schema:datePublished "1585" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE007714> .
+
+adi:e7PbxpNbbM2c-FpDKzwoabaHt a rdf:Statement ;
+    bf:electronicLocator <https://sourcelibrary.org/book/of-heroic-frenzies-bruno/page/69520588ab34727b1f042d15> ;
+    bf:heldBy adi:SAbJgKrWpRYN ;
+    wdt:P291 adi:2ndYJApSi6Xm ;
+    rdf:object "Nd9a8ac9feec846e4b31bb0c2fa37ef2a" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:e7PbxpNbbM2c ;
+    schema:datePublished "1585" .
+
+adi:e7PbxpNbbM2c-QnewRjiUtHwL a rdf:Statement ;
     dcterms:references adi:AwpgRUaYkZWy,
         adi:nTfey59hNUfR ;
     rdf:object "1583" ;
     rdf:predicate <> ;
     rdf:subject adi:e7PbxpNbbM2c .
 
-adi:e7PbxpNbbM2c-FkwCKXNedgJ2 a rdf:Statement ;
-    bf:electronicLocator <https://sourcelibrary.org/book/of-heroic-frenzies-bruno/page/69520588ab34727b1f042d15> ;
-    bf:heldBy adi:SAbJgKrWpRYN ;
-    wdt:P291 adi:2ndYJApSi6Xm ;
-    rdf:object "Ne71f04cfe2b04d6fa3686747cc6a84e8" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:e7PbxpNbbM2c ;
-    schema:datePublished "1585" .
-
-adi:e7PbxpNbbM2c-XmkEzSsGY4xp a rdf:Statement ;
+adi:e7PbxpNbbM2c-jSseqzkaeXxL a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10857258> ;
     wdt:P291 adi:64m48iDXC7Fc ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10857258/manifest> ;
-    rdf:object "N0fe68dae21e1476eb586a9c8a90735d3" ;
+    rdf:object "N56e718b0265041e9b50fc10497480679" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:e7PbxpNbbM2c ;
     schema:datePublished "1585" ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb10857258> .
-
-adi:e7PbxpNbbM2c-f857eDvXBTxj a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:F5twPYgd9Q3X ;
-    rdf:predicate <> ;
-    rdf:subject adi:e7PbxpNbbM2c .
-
-adi:e7PbxpNbbM2c-kPhX8FUyUt8A a rdf:Statement ;
-    dcterms:publisher adi:mzVqud2uGYeD ;
-    wdt:P291 adi:2ndYJApSi6Xm,
-        adi:64m48iDXC7Fc ;
-    rdf:object "Ne5293df2a0204747b68ce1d656fb2981" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:e7PbxpNbbM2c ;
-    schema:datePublished "1585" ;
-    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE007714> .
 
 adi:e7PbxpNbbM2c a rdfs:Resource ;
     rdfs:label "De gli eroici furori" ;
