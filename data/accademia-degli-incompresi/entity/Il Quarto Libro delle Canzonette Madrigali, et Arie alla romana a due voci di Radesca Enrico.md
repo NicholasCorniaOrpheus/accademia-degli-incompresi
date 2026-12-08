@@ -29,4 +29,5 @@ has_part:
 instrumentation:
   - quantity: 2
     value: "[[voice]]"
+digitized: complete
 ---

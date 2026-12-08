@@ -16,7 +16,7 @@ contributor:
   - role: "[[composer]]"
     value: "[[Amante Franzoni]]"
 part_of:
-  - value: "[[Il Secondo libro delli Fioretti Musicali a tre voci d'Amante Franzoni Mantovano]]"
+  - value: "[[Il primo libro di canzoni, e madrigaletti, a tre, et a quattro voci di Marcello Albano]]"
 instrumentation:
 local_asset_path: ./assets/music_compositions/albano-deh_girate,_luci_amate
 based_on:

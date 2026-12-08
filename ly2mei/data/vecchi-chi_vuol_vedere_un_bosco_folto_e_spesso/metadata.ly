@@ -1,0 +1,11 @@
+title = "Chi vuol veder un bosco folto e spesso"
+madrigal_book = "Canzonette di Oratio Vecchi da Modona Libro Primo a quattro voci"
+year = "1580"
+composer = "Orazio Vecchi"
+publisher="Angelo Gardano"
+poet = "Angelo Grillo"
+collection = "Rime di diversi celebri poeti dell'età nostra"
+annotator = "Nicholas Cornia, A Whirlpool of Imaginary Sounds project at Orpheus Instituut"
+incipit = "C"
+page_size = #22
+orientation = #'portrait

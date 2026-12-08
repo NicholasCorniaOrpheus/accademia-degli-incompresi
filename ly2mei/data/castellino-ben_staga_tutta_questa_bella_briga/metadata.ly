@@ -1,0 +1,11 @@
+title = "Ben staga tutta questa bella briga"
+madrigal_book = "Il primo libro delle villote di Aluvise Castellino"
+year = "1541"
+composer = "Alvise Castellino"
+publisher="Antonio Gardano"
+poet = ""
+collection = ""
+annotator = "Nicholas Cornia, A Whirlpool of Imaginary Sounds project at Orpheus Instituut"
+incipit = "B"
+page_size = #22
+orientation = #'landscape

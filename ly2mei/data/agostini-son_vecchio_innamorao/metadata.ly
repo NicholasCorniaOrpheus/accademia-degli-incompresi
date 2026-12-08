@@ -1,0 +1,11 @@
+title = "Son vecchio innamorao"
+madrigal_book = "Musica di Lodovico Agostini sopra le rime bizzarre di Andrea Calmo"
+year = "1567"
+composer = "Lodovico Agostini"
+publisher=""
+poet = "Andrea Calmo"
+collection = ""
+annotator = "Nicholas Cornia, A Whirlpool of Imaginary Sounds project at Orpheus Instituut"
+incipit = "S"
+page_size = #22
+orientation = #'portrait

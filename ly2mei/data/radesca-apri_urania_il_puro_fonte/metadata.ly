@@ -1,0 +1,11 @@
+title = "Apri Urania il puro fonte"
+madrigal_book = "Il Quarto Libro delle Canzonette Madrigali, et Arie alla romana a due voci"
+year = "1610"
+composer = "Enrico Radesca"
+publisher="Giacomo Vincenti"
+poet = "Ansaldo Cebà"
+collection = "Rime d'Ansaldo Cebà"
+annotator = "Nicholas Cornia, A Whirlpool of Imaginary Sounds project at Orpheus Instituut"
+incipit = "A"
+page_size = #22
+orientation = #'portrait

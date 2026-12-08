@@ -5,6 +5,7 @@ description:
 identifier:
   - https://edit16.iccu.sbn.it/titolo/CNCE070826
 described_by_source:
+  - "[[(Palmer 2016)]]"
 image:
 aliases:
 instance_of:

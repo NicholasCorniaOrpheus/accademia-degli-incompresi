@@ -19,12 +19,22 @@ has_version:
       - "[[Venezia]]"
     permalink: http://id.sbn.it/bid/LO1E001434
     publisher: "[[Giovanni Battista Ciotti]]"
+    external_source: https://books.google.be/books?id=JEXbCkKpDEAC
+    note: Volume 1
+  - publication_date: 1602
+    place_of_publication:
+      - "[[Venezia]]"
+    permalink: http://id.sbn.it/bid/LO1E001434
+    publisher: "[[Giovanni Battista Ciotti]]"
+    external_source: https://books.google.be/books?id=flkhdrGKt4EC
+    note: Volume 2
 contributor:
   - role: "[[author]]"
     value: "[[Gaspare Murtola]]"
   - role: "[[author]]"
     value: "[[Giambattista Marino]]"
 subject:
+  - "[[visual arts]]"
 has_part:
 based_on:
 ---

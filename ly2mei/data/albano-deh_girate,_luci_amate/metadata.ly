@@ -1,0 +1,11 @@
+title = "Deh girate, luci amate"
+madrigal_book = "Il primo libro di canzoni, e madrigaletti, a tre, et a quattro voci"
+year = "1616"
+composer = "Marcello Albano"
+publisher="Giovanni Giacomo Carlino"
+poet = "Isabella Andreini"
+collection = "Rime d'Isabella Andreini padovana comica Gelosa"
+annotator = "Nicholas Cornia, A Whirlpool of Imaginary Sounds project at Orpheus Instituut"
+incipit = "D"
+page_size = #22
+orientation = #'portrait

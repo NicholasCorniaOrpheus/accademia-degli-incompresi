@@ -35,6 +35,17 @@ ficta = { \once \set suggestAccidentals = ##t }
       \new Voice = "canto" {  \include "./c_music_p.ly" }
     >>
     \new Lyrics \lyricsto "canto" { \include "./c_lyrics_p.ly" }
+    % --- QUINTO ---
+    \new Staff \with { 
+      \include "../voice_options_score.ly" 
+      \omit Stem.direction
+      instrumentName = "Quinto"
+      shortInstrumentName = "Q."
+      midiInstrument = "choir aahs"
+    } <<
+      \new Voice = "quinto" {  \include "./q_music_p.ly" }
+    >>
+    \new Lyrics \lyricsto "quinto" { \include "./q_lyrics_p.ly" }
     
     
     % --- ALTO ---
@@ -49,17 +60,6 @@ ficta = { \once \set suggestAccidentals = ##t }
     >>
     \new Lyrics \lyricsto "alto" { \include "./a_lyrics_p.ly" }
     
-    % --- QUINTO ---
-    \new Staff \with { 
-      \include "../voice_options_score.ly" 
-      \omit Stem.direction
-      instrumentName = "Quinto"
-      shortInstrumentName = "Q."
-      midiInstrument = "choir aahs"
-    } <<
-      \new Voice = "quinto" {  \include "./q_music_p.ly" }
-    >>
-    \new Lyrics \lyricsto "quinto" { \include "./q_lyrics_p.ly" }
     
     
     % --- TENORE ---

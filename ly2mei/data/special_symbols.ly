@@ -9,3 +9,5 @@ hiddenTime = {\once \omit Staff.TimeSignature}
 
 corr = { } % used for correction of original score for performance edition
 endCorr = { }
+damage = { }
+endDamage = { } % used for damaged passages of original score

@@ -64,8 +64,19 @@ Sequialtera and Tripla proportions are not covered in Lilypond, while in MEI are
 
 My custom solution is to use Lilypond's `\musicglyph` elements inside a markup on a silent element `s4-\tweak extra-offset #'(0 . -3.5) ^\markup{ \musicglyph #"three"}` for the Tripla and `s4-\tweak extra-offset #'(0 . -5.5) ^\markup{ \column{ \musicglyph #"three" \musicglyph #"two"} }` for the Sesquialtera.
 
+### Color notes
+
+`\turnBlack` will turn a single note to black.
+
 ### Alteration
 
 No musica ficta will be provided, trying to be faithful to the actual notation. Alteration on the page are always followed by a `!` sign in the Lilypond notation. Sharp signs intended as a natural one, like on a B are encoded as `bs!` even if its meaning is `b!`.
 
 In the performance edition, suggested alterations are indicated via the `\ficta` custom command, placing the alteration above the note.
+
+### Corrections and Damaged sections
+
+`\corr` and `\endCorr` will indicate the elements that have been changed in the performance edition.
+
+Similarly, damaged passages and indicated between `\damage` and `\endDamage` and will be translated to the `<damage>` element.
+

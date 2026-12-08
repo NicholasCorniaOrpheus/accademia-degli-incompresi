@@ -1,5 +1,11 @@
 ---
 class: Agent
+identifier:
+  - http://www.wikidata.org/entity/Q435300
+image: https://upload.wikimedia.org/wikipedia/commons/3/37/Frane_Petric.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+described_by_source:
+  - "[[(Niebelska-Rajca 2018)]]"
+description:
 instance_of:
   - "[[human]]"
 gender: "[[male]]"
@@ -19,9 +25,9 @@ related_to:
     relationship: "[[teacher]]"
 notable_work:
 interested_in:
+  - value: "[[neoplatonism]]"
+  - value: "[[wonder]]"
 catalog_identifier:
 present_in_work:
-identifier:
-  - http://www.wikidata.org/entity/Q435300
-image: https://upload.wikimedia.org/wikipedia/commons/3/37/Frane_Petric.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
 ---
+According to [[(Niebelska-Rajca 2018)]], the main assumption of Patrizi's theory of poetic invention is based on the concepts of [[verisimilitude]] (_eikos_), plausibility (_adunata eikota_) and [[wonder]] (_thaumatson_).

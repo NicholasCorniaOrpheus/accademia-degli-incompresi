@@ -1,0 +1,11 @@
+title = "Ingiustissimo Amor perché sì raro"
+madrigal_book = "Il primo libro de madrigali a note negre"
+year = "1545"
+composer = "Vincenzo Ruffo"
+publisher="Antonio Gardano"
+poet = "Ludovico Ariosto"
+collection = "Orlando furioso"
+annotator = "Nicholas Cornia, A Whirlpool of Imaginary Sounds project at Orpheus Instituut"
+incipit = "I"
+page_size = #22
+orientation = #'landscape
