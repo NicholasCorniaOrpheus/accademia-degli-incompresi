@@ -1,11 +1,82 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/hReeUxU4MvTW",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hReeUxU4MvTW",
       "label": "(Abramov-van Rijk 2014)",
       "class": "BibliographicResource",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HAf8z4Ck6tm2",
+      "label": "Pier Francesco Giambullari",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FtwTVHrrj6nw",
+      "label": "Antonio Minturno",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QMozPHrNbZc",
+      "label": "Carlo Lenzoni",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwrohQMfzoY7",
+      "label": "L'arte poetica del sig. Antonio Minturno",
+      "class": "Book",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BGrBUikWEMt7",
+      "label": "Carlo Lenzoni In difesa della lingua fiorentina, et di Dante. Con le regole da far bella et numerosa la prosa",
+      "class": "Book",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HAf8z4Ck6tm2",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hReeUxU4MvTW",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FtwTVHrrj6nw",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hReeUxU4MvTW",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QMozPHrNbZc",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hReeUxU4MvTW",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwrohQMfzoY7",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hReeUxU4MvTW",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BGrBUikWEMt7",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hReeUxU4MvTW",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/LwrohQMfzoY7",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FtwTVHrrj6nw",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BGrBUikWEMt7",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HAf8z4Ck6tm2",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BGrBUikWEMt7",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7QMozPHrNbZc",
+      "property": "contributor"
+    }
+  ]
 }

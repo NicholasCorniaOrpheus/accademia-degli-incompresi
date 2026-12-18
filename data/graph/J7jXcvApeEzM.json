@@ -1,11 +1,45 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/J7jXcvApeEzM",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/J7jXcvApeEzM",
       "label": "architect",
       "class": "Concept",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GukmaG54gCcS",
+      "label": "occupation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/TFZNdjADaAMx",
+      "label": "Giovanni Battista Aleotti",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Giovan_Battista_Aleotti.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iNdoFVbAtpFo",
+      "label": "Vitruvius",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/J7jXcvApeEzM",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GukmaG54gCcS",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/TFZNdjADaAMx",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/J7jXcvApeEzM",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/iNdoFVbAtpFo",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/J7jXcvApeEzM",
+      "property": "occupation"
+    }
+  ]
 }

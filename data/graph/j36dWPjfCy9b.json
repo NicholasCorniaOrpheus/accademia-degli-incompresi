@@ -1,11 +1,81 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/j36dWPjfCy9b",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j36dWPjfCy9b",
       "label": "(Feldman 1991)",
+      "class": "BibliographicResource",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xr5dSnWMoPtK",
+      "label": "I diporti di m. Girolamo Parabosco",
+      "class": "Book",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HtVJryyPGKme",
+      "label": "Domenico Venier",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZcWT5Zdy9Zwp",
+      "label": "Girolamo Parabosco",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Girolamo_Parabosco_by_Giuseppe_Calendi.jpg?utm_source=it.wikisource.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MZXypUcEkwv4",
+      "label": "(Fenlon 2002)",
       "class": "BibliographicResource",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j36dWPjfCy9b",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MZXypUcEkwv4",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xr5dSnWMoPtK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j36dWPjfCy9b",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HtVJryyPGKme",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j36dWPjfCy9b",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZcWT5Zdy9Zwp",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j36dWPjfCy9b",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZcWT5Zdy9Zwp",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/j36dWPjfCy9b",
+      "property": "member_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xr5dSnWMoPtK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZcWT5Zdy9Zwp",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HtVJryyPGKme",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MZXypUcEkwv4",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HtVJryyPGKme",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MZXypUcEkwv4",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZcWT5Zdy9Zwp",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/MZXypUcEkwv4",
+      "property": "described_by_source"
+    }
+  ]
 }

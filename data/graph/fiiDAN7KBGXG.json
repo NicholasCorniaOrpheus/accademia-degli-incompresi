@@ -1,11 +1,108 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
       "label": "(Ferrone 2014)",
       "class": "BibliographicResource",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HaBPdxRzHFy5",
+      "label": "Musiche de alcuni eccellentissimi musici composte per la Maddalena, Sacra Rappresentazione di Gio. Battista Andreini",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/notated_music.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/W5f76L52iw85",
+      "label": "La cortesia di Leone, e di Ruggiero con la morte di Rodomonte",
+      "class": "Book",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Fas4LiyE5uzU",
+      "label": "Isabella Andreini",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Rime_d%27Isabella_Andreini_1603%2C_frontispiece%2C_engraved_portrait_-_Gallica_2014_%28adjusted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7uc3HpANhgwB",
+      "label": "Silvio Fiorillo",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Sji5iwgfaJm5",
+      "label": "Mirtilla. Pastorale d'Isabella Andreini",
+      "class": "Book",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/aMwmQ8m4Zvc6",
+      "label": "Francesco Andreini",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Portrait_of_Francesco_Andreini_in_the_costume_of_Capitano_Spavento%2C_at_Viilandry_-_Fondazione_Federico_Zeri_112346_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/HaBPdxRzHFy5",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/W5f76L52iw85",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/W5f76L52iw85",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Fas4LiyE5uzU",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Fas4LiyE5uzU",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7uc3HpANhgwB",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Sji5iwgfaJm5",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/aMwmQ8m4Zvc6",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/fiiDAN7KBGXG",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/W5f76L52iw85",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7uc3HpANhgwB",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Fas4LiyE5uzU",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/aMwmQ8m4Zvc6",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Sji5iwgfaJm5",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Fas4LiyE5uzU",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/aMwmQ8m4Zvc6",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Fas4LiyE5uzU",
+      "property": "related_to"
+    }
+  ]
 }

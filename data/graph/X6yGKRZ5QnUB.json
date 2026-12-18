@@ -1,11 +1,150 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
       "label": "(Niebelska-Rajca 2018)",
       "class": "BibliographicResource",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bdwM987NK5hr",
+      "label": "Francesco Patrizi",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Frane_Petric.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mLHhEN8pMtct",
+      "label": "Proteus",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FQriedsG5oxZ",
+      "label": "Dialogi di messer Alessandro Lionardi della inventione poetica",
+      "class": "Book",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xyc9gEAh7nPE",
+      "label": "Giuseppe Arcimboldo",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Giuseppe_Arcimboldo_-_Self_Portrait_-_Google_Art_Project.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "label": "Alessandro Lionardi",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh",
+      "label": "ingenuity",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/R94hTZXAe5SL",
+      "label": "Quattro libri della lingua toscana Di m. Bernardino Tomitano",
+      "class": "Book",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/book.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YhKrNQitoXh8",
+      "label": "art of memory",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bdwM987NK5hr",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bdwM987NK5hr",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mLHhEN8pMtct",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FQriedsG5oxZ",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xyc9gEAh7nPE",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "interested_in"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/R94hTZXAe5SL",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/YhKrNQitoXh8",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/X6yGKRZ5QnUB",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FQriedsG5oxZ",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FQriedsG5oxZ",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh",
+      "property": "interested_in"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FQriedsG5oxZ",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/EoKz54c6NJUK",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mLHhEN8pMtct",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/R94hTZXAe5SL",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SkejS2gdGAbh",
+      "property": "subject"
+    }
+  ]
 }

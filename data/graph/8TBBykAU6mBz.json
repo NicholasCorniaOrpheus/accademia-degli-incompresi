@@ -1,11 +1,23 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/8TBBykAU6mBz",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8TBBykAU6mBz",
       "label": "religious tolerance",
       "class": "Concept",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VjRakZk23U7f",
+      "label": "Veggio rilucer sol di armate squadre",
+      "class": "PoeticWork",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/poetic_work.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VjRakZk23U7f",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/8TBBykAU6mBz",
+      "property": "subject"
+    }
+  ]
 }

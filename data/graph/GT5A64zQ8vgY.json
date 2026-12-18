@@ -1,11 +1,67 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/GT5A64zQ8vgY",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GT5A64zQ8vgY",
       "label": "astronomer",
       "class": "Concept",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2zAFvhRTBMwa",
+      "label": "Tycho Brahe",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GukmaG54gCcS",
+      "label": "occupation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QmDX7vvxBQGt",
+      "label": "Peter Apian",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dXXKXfxg72dt",
+      "label": "Bonaventura Cavalieri",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Bonaventura_Cavalieri._Fusinati_sculp_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ctMjFjbXnyeP",
+      "label": "Giovanni Battista Lauri",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GT5A64zQ8vgY",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GukmaG54gCcS",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/2zAFvhRTBMwa",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GT5A64zQ8vgY",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/QmDX7vvxBQGt",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GT5A64zQ8vgY",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/dXXKXfxg72dt",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GT5A64zQ8vgY",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ctMjFjbXnyeP",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/GT5A64zQ8vgY",
+      "property": "occupation"
+    }
+  ]
 }

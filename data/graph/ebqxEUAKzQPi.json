@@ -1,11 +1,23 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/ebqxEUAKzQPi",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ebqxEUAKzQPi",
       "label": "grandparent",
       "class": "Concept",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VeKJvtknJFsU",
+      "label": "Ercole Bentivoglio the Elder",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/VeKJvtknJFsU",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ebqxEUAKzQPi",
+      "property": "related_to"
+    }
+  ]
 }

@@ -1,11 +1,23 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/mQxGXBF6VnoU",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mQxGXBF6VnoU",
       "label": "collection of literary works",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJWWWdGAKDuN",
+      "label": "letter collection",
       "class": "Concept",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nJWWWdGAKDuN",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/mQxGXBF6VnoU",
+      "property": "subclass_of"
+    }
+  ]
 }

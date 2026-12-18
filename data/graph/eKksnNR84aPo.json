@@ -1,11 +1,50 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/eKksnNR84aPo",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eKksnNR84aPo",
       "label": "wonder",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bdwM987NK5hr",
+      "label": "Francesco Patrizi",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Frane_Petric.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xyc9gEAh7nPE",
+      "label": "Giuseppe Arcimboldo",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Giuseppe_Arcimboldo_-_Self_Portrait_-_Google_Art_Project.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XDrvy6onGzZu",
+      "label": "emotion",
       "class": "Concept",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/concept.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eKksnNR84aPo",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/XDrvy6onGzZu",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bdwM987NK5hr",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eKksnNR84aPo",
+      "property": "interested_in"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bdwM987NK5hr",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eKksnNR84aPo",
+      "property": "related_to"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/Xyc9gEAh7nPE",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/eKksnNR84aPo",
+      "property": "interested_in"
+    }
+  ]
 }

@@ -1,11 +1,23 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/83PdrW4EK86h",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/83PdrW4EK86h",
       "label": "(Salomoni 2026)",
       "class": "BibliographicResource",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hJdw9imKVPNG",
+      "label": "Laudomia Forteguerri-Petrucci",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/hJdw9imKVPNG",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/83PdrW4EK86h",
+      "property": "described_by_source"
+    }
+  ]
 }

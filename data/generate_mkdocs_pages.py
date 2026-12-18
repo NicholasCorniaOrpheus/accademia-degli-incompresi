@@ -3,6 +3,8 @@ from kblight.entity import assets
 from kblight import utilities
 from pathlib import Path
 
+print(d3_graph.__file__)
+
 credentials = utilities.json2dict("./config/credentials.json")
 
 base_url = credentials["kblight"]["base_url"]

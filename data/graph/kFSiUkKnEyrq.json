@@ -1,11 +1,23 @@
 {
   "nodes": [
     {
-      "id": "https://NicholasCorniaOrpheus.github.io/accademia-degli-incompresi/entity/kFSiUkKnEyrq",
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kFSiUkKnEyrq",
       "label": "(Rhodes and Sawday 2000)",
       "class": "BibliographicResource",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/bibliographic_resource.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nLnJUmUZxJCb",
+      "label": "Gerolamo Cardano",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/accademia-degli-incompresi/main/data/accademia-degli-incompresi/assets/icons/agent.png"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/nLnJUmUZxJCb",
+      "target": "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/kFSiUkKnEyrq",
+      "property": "described_by_source"
+    }
+  ]
 }
