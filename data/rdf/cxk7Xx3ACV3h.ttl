@@ -1,0 +1,45 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:cxk7Xx3ACV3h-6vNwZExs5Jah a rdf:Statement ;
+    dcterms:publisher adi:KVHfU3q9YctW ;
+    wdt:P291 adi:jLwcTv9NEzFF ;
+    rdf:object "Nfe64a6e24a53401ab96dbd1fdb491bba" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:cxk7Xx3ACV3h ;
+    schema:datePublished "1547" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE062928> .
+
+adi:cxk7Xx3ACV3h-QVuYLfU9dTNi a rdf:Statement ;
+    bf:electronicLocator <https://www.google.be/books/edition/Veglia_villanesca_In_verse/vOVoAAAAcAAJ> ;
+    wdt:P291 adi:jLwcTv9NEzFF ;
+    rdf:object "N54bd9d2aeafd4d9dab426ec1ea4bb54d" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:cxk7Xx3ACV3h ;
+    schema:datePublished "1521" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE062930> .
+
+adi:cxk7Xx3ACV3h-iQcaYTYsor2v a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:KM2BjjUeMHqR ;
+    rdf:predicate <> ;
+    rdf:subject adi:cxk7Xx3ACV3h .
+
+adi:cxk7Xx3ACV3h a rdfs:Resource ;
+    rdfs:label "Veglia villanesca. Composta per el discreto giovane m. Francesco Fonsi" ;
+    <> adi:KM2BjjUeMHqR,
+        "1521" ;
+    dc:subject adi:4gDUdsQ3zgkL,
+        adi:5kTufm84drrw ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE062930> ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:YKVpR59DXxHU ;
+    wdt:P31 adi:Fg6xCVoGsz3M ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

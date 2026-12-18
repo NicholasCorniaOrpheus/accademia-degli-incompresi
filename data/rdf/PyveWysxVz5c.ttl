@@ -1,0 +1,54 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix pdc: <http://postdata.linhd.uned.es/ontology/postdata-core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:PyveWysxVz5c-2Y8Pz8qdgnda a rdf:Statement ;
+    rdf:object adi:RYgwWvCbEmKy ;
+    rdf:predicate <> ;
+    rdf:subject adi:PyveWysxVz5c ;
+    ns1:P304 "15" ;
+    ns1:P958 "Mad. XII" ;
+    schema:volumeNumber "2" .
+
+adi:PyveWysxVz5c-ZnLP5cRcdwAr a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:msaShVwusGue ;
+    rdf:predicate <> ;
+    rdf:subject adi:PyveWysxVz5c .
+
+adi:PyveWysxVz5c a rdfs:Resource ;
+    rdfs:label "Di marmo siete voi" ;
+    <> adi:RYgwWvCbEmKy,
+        adi:msaShVwusGue ;
+    pdc:poeticType adi:XnhvNmB6wXvC ;
+    pdc:text """Di marmo siete voi
+Donna, a i colpi d'Amore, al pianto mio:
+E di marmo son'io
+A le vostr'ire, & a gli stratij suoi.
+Per Amor, per Natura
+Io costante, e voi dura,
+Ambo siam sassi, el'un'e l'altro è scoglio,
+Io di fé, voi d'orgoglio.""" ;
+    dc:subject adi:KX53XRWp7L4v,
+        adi:KuorvRGvXbTz ;
+    dcterms:identifier <https://repim.itatti.harvard.edu/resource/?uri=http%3A%2F%2Frepim.unibo.it%2Fresource%2FWORK%2F017200000101_PPPP00176900C> ;
+    dcterms:type "PoeticWork" ;
+    wdt:P1343 adi:krJNW7CuZmu4 ;
+    wdt:P31 adi:jAqiUUC7GsgE ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:HdQB3CYz2ig3,
+        adi:LBUMoVayqW8X,
+        adi:MfBWzgNTqiki,
+        adi:V36FcS9rEB3j,
+        adi:VFabTiMFEU5U,
+        adi:nvrW4RmfLacv ;
+    ns1:P2551 adi:NtX3nd34H3Wn,
+        adi:RgpUuygeKhUh .
+

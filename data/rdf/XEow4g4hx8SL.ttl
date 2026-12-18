@@ -1,0 +1,44 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:XEow4g4hx8SL-2khKckEfTA8w a rdf:Statement ;
+    bf:Role adi:HgaJFMird2sb ;
+    rdf:object adi:eaa8WQahyAus ;
+    rdf:predicate <> ;
+    rdf:subject adi:XEow4g4hx8SL .
+
+adi:XEow4g4hx8SL-F6Jpd6zuiJna a rdf:Statement ;
+    dcterms:publisher adi:iL2SEMjtH5ui ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Nfa07f24e3e184038a72ad6aa1cb7dec0" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:XEow4g4hx8SL ;
+    schema:datePublished "1542" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE045967> .
+
+adi:XEow4g4hx8SL-jiXdjsia6VnM a rdf:Statement ;
+    bf:Role adi:CgtXMynJGovX ;
+    rdf:object adi:AhuofsYGMSeh ;
+    rdf:predicate <> ;
+    rdf:subject adi:XEow4g4hx8SL .
+
+adi:XEow4g4hx8SL a rdfs:Resource ;
+    rdfs:label "Adriani Willaert sex vocum, que vulgo motecta dicuntur Liber primus" ;
+    <> adi:AhuofsYGMSeh,
+        adi:eaa8WQahyAus,
+        "1542" ;
+    dc:description "First book of motets six voices" ;
+    dc:subject adi:5kTufm84drrw ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE045967> ;
+    dcterms:title "Adriani Willaert musicorum omnium qui hactenus et nostro, et maiorum evo floruerint, longe, ac sine controversia principis celeberrimi, et in presenti illustrissimae reipublicae Venetiarum in ede divi Marci capelle rectorisque eminentissimi, Musicorum, sex vocum, que vulgo motecta dicuntur ... Liber primus" ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P1343 adi:MZXypUcEkwv4 ;
+    wdt:P31 adi:WoXXLHXBBLj4 ;
+    wdt:P870 adi:KAkMZBpLwrNE .
+

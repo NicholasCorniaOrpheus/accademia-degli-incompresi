@@ -6,27 +6,28 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:ZcWT5Zdy9Zwp-8P7YRdXzMQds a rdf:Statement ;
-    dcterms:references adi:6TbtBehFUF3E ;
-    rdf:object adi:8SSZXxbeWwV7 ;
-    rdf:predicate <> ;
-    rdf:subject adi:ZcWT5Zdy9Zwp .
-
-adi:ZcWT5Zdy9Zwp-DzE6aCW42KaW a rdf:Statement ;
-    dcterms:references adi:ax9MhV3Kc6At ;
-    rdf:object adi:NHx6kTUABgvu ;
-    rdf:predicate <> ;
-    rdf:subject adi:ZcWT5Zdy9Zwp .
-
-adi:ZcWT5Zdy9Zwp-EKK4iFpZvHc9 a rdf:Statement ;
+adi:ZcWT5Zdy9Zwp-C5jNwbHnisXC a rdf:Statement ;
     dcterms:references adi:jcCzXG7EqUGy ;
     rdf:object adi:mXh2Rsv82eCY ;
     rdf:predicate <> ;
     rdf:subject adi:ZcWT5Zdy9Zwp .
 
-adi:ZcWT5Zdy9Zwp-JWuDWJANYNgb a rdf:Statement ;
+adi:ZcWT5Zdy9Zwp-FcsxUATAiakk a rdf:Statement ;
     bf:heldBy adi:ax9MhV3Kc6At ;
     rdf:object "20353" ;
+    rdf:predicate <> ;
+    rdf:subject adi:ZcWT5Zdy9Zwp .
+
+adi:ZcWT5Zdy9Zwp-SSF6KD3QwUQb a rdf:Statement ;
+    dcterms:references adi:6TbtBehFUF3E ;
+    rdf:object adi:8SSZXxbeWwV7 ;
+    rdf:predicate <> ;
+    rdf:subject adi:ZcWT5Zdy9Zwp .
+
+adi:ZcWT5Zdy9Zwp-XXTsjLooanPf a rdf:Statement ;
+    dcterms:references adi:ax9MhV3Kc6At,
+        adi:j36dWPjfCy9b ;
+    rdf:object adi:NHx6kTUABgvu ;
     rdf:predicate <> ;
     rdf:subject adi:ZcWT5Zdy9Zwp .
 
@@ -39,6 +40,9 @@ adi:ZcWT5Zdy9Zwp a rdfs:Resource ;
         adi:mXh2Rsv82eCY ;
     dcterms:identifier <http://www.wikidata.org/entity/Q29300> ;
     dcterms:type "Agent" ;
+    wdt:P1343 adi:LopzLbNHXviz,
+        adi:MZXypUcEkwv4,
+        adi:j36dWPjfCy9b ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     schema:gender adi:8UjQ7UabobgD .
 

@@ -1,0 +1,38 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:TsyRWkSV7jXY-2mRKrXvT5i6M a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=WW5YyQYN8foC> ;
+    wdt:P291 adi:noxgdEZ8TnkL ;
+    rdf:object "N6906ee24fa4248208877e0130fc98dac" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:TsyRWkSV7jXY ;
+    schema:datePublished "1570" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE023449> .
+
+adi:TsyRWkSV7jXY-UEpcfexpEYcz a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:EWj5QEiLF3vY ;
+    rdf:predicate <> ;
+    rdf:subject adi:TsyRWkSV7jXY .
+
+adi:TsyRWkSV7jXY a rdfs:Resource ;
+    rdfs:label "Bernardini Telesii Consentini De rerum natura" ;
+    <> adi:EWj5QEiLF3vY,
+        "1570" ;
+    dc:subject adi:MeCVRw88z9MS,
+        adi:cJ4AZvHTtb9D,
+        adi:e9xDpfZUGDNT ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE023449> ;
+    dcterms:title "Bernardini Telesii Consentini De rerum natura iuxta propria principia, liber primus, et secundus, denuo editi" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:G93vjKn4MBtn ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    wdt:P870 adi:KAkMZBpLwrNE .
+

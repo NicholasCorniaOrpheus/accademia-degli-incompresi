@@ -7,7 +7,14 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:FMajZAbtZyLH-39oDn6mhYDUm a rdf:Statement ;
+adi:FMajZAbtZyLH-BxQcuqskweMj a rdf:Statement ;
+    rdf:object adi:XA5ekHU5qVb9 ;
+    rdf:predicate <> ;
+    rdf:subject adi:FMajZAbtZyLH ;
+    schema:endDate "1544" ;
+    schema:startDate "1543" .
+
+adi:FMajZAbtZyLH-W3FB7WAyHZgJ a rdf:Statement ;
     dcterms:references adi:7e7My82bBVVW ;
     rdf:object adi:c6tG7gLtkLB4 ;
     rdf:predicate <> ;
@@ -15,14 +22,7 @@ adi:FMajZAbtZyLH-39oDn6mhYDUm a rdf:Statement ;
     schema:endDate "1546" ;
     schema:startDate "1545" .
 
-adi:FMajZAbtZyLH-5KgGrfJhXw3o a rdf:Statement ;
-    rdf:object adi:XA5ekHU5qVb9 ;
-    rdf:predicate <> ;
-    rdf:subject adi:FMajZAbtZyLH ;
-    schema:endDate "1544" ;
-    schema:startDate "1543" .
-
-adi:FMajZAbtZyLH-98S77mBzp9Et a rdf:Statement ;
+adi:FMajZAbtZyLH-ZGgxUztzJfgm a rdf:Statement ;
     bf:heldBy adi:ax9MhV3Kc6At ;
     rdf:object "15698" ;
     rdf:predicate <> ;
@@ -36,10 +36,12 @@ adi:FMajZAbtZyLH a rdfs:Resource ;
         adi:d7GAFF5Z8c9T,
         adi:edLFhkc6mVw6,
         adi:mT3aY8t7yatb,
-        adi:noRgAWmjYV8o ;
+        adi:noRgAWmjYV8o,
+        "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/7Js6KNpDYJmX" ;
     dcterms:identifier ns1:Q601844 ;
     dcterms:type "Agent" ;
     wdt:P1343 adi:7e7My82bBVVW,
+        adi:9FDosdrMeGwh,
         adi:GUEpgrvfW73k ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     ns1:P800 adi:Vk7WPkWbFVrj ;

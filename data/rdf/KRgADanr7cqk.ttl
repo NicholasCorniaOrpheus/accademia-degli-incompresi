@@ -2,43 +2,54 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:KRgADanr7cqk-GqQMDSpmcgLA a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:M6PatcnEXsv4 ;
-    rdf:predicate <> ;
-    rdf:subject adi:KRgADanr7cqk .
-
-adi:KRgADanr7cqk-H8exe6giTc4g a rdf:Statement ;
+adi:KRgADanr7cqk-AfHWQpXGVYdJ a rdf:Statement ;
     bf:electronicLocator <https://bdt.bibcom.trento.it/Testi-a-stampa/16076> ;
     wdt:P291 adi:edLFhkc6mVw6 ;
     wdt:P6108 <https://dl.unito.it/fedora/objects/mag:956/datastreams/MMIIIF/content> ;
-    rdf:object "N4a16d98e3b2148bbbf080da12df28975" ;
+    rdf:object "Nc024474d1b6446c5b0c4c50a07232ec1" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:KRgADanr7cqk ;
     schema:datePublished "1557" ;
     schema:url <https://edit16.iccu.sbn.it/titolo/CNCE005675> .
 
-adi:KRgADanr7cqk-NYGrM4JX9qZ3 a rdf:Statement ;
+adi:KRgADanr7cqk-CYSh632aBxNH a rdf:Statement ;
+    bf:Role adi:CgtXMynJGovX ;
+    rdf:object adi:Hbv5BTLjNJJU ;
+    rdf:predicate <> ;
+    rdf:subject adi:KRgADanr7cqk .
+
+adi:KRgADanr7cqk-ETM4HWE5yHTv a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:M6PatcnEXsv4 ;
+    rdf:predicate <> ;
+    rdf:subject adi:KRgADanr7cqk .
+
+adi:KRgADanr7cqk-Fnq2GR8XNqkM a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=PGjYPO51jtEC> ;
+    dcterms:publisher adi:Nrc7Q9qSQkVj ;
+    wdt:P291 adi:mT3aY8t7yatb ;
+    rdf:object "Na4bd7f8fc5654a6782fde69a8753041a" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:KRgADanr7cqk ;
+    schema:datePublished "1556" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE005674> .
+
+adi:KRgADanr7cqk-Xh5GM79V68A4 a rdf:Statement ;
     bf:Role adi:WvTteUPEscDk ;
     rdf:object adi:NUugReNRnF66 ;
     rdf:predicate <> ;
     rdf:subject adi:KRgADanr7cqk .
 
-adi:KRgADanr7cqk-S6pPVpatTHAH a rdf:Statement ;
+adi:KRgADanr7cqk-jEs4os4WtdM8 a rdf:Statement ;
     bf:Role adi:CgtXMynJGovX ;
     rdf:object adi:Lb2oTLg4h2DU ;
-    rdf:predicate <> ;
-    rdf:subject adi:KRgADanr7cqk .
-
-adi:KRgADanr7cqk-eovAYdBWvNnN a rdf:Statement ;
-    bf:Role adi:CgtXMynJGovX ;
-    rdf:object adi:Hbv5BTLjNJJU ;
     rdf:predicate <> ;
     rdf:subject adi:KRgADanr7cqk .
 
@@ -48,7 +59,7 @@ adi:KRgADanr7cqk a rdfs:Resource ;
         adi:Lb2oTLg4h2DU,
         adi:M6PatcnEXsv4,
         adi:NUugReNRnF66,
-        "1557" ;
+        "1556" ;
     dc:description "(Fictional) dialogues from academic gatherings of salonnière Giovanna d'Aragona." ;
     dc:subject adi:WvTteUPEscDk,
         adi:jSo2wG8h9SDa,
@@ -59,5 +70,6 @@ adi:KRgADanr7cqk a rdfs:Resource ;
     wdt:P1343 adi:ieJs49RBeEXp ;
     wdt:P31 adi:2jTZtcMb8cpv,
         adi:3FmSxcCP5CUS ;
-    skos:altLabel "Le insegne del tempio della signora donna Giovanna d'Aragona" .
+    skos:altLabel "Le insegne del tempio della signora donna Giovanna d'Aragona" ;
+    ns1:P180 adi:hJdw9imKVPNG .
 

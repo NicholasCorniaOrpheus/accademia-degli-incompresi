@@ -8,31 +8,31 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:PJWwV9kaw4EV-87MBoi8B3Vf9 a rdf:Statement ;
-    bf:electronicLocator <https://books.google.be/books?id=SRA_cgAACAAJ> ;
-    bf:heldBy adi:AzUvH7dVAeqb ;
-    wdt:P291 adi:KRRRxZVRjFto ;
-    rdf:object "N78dfe986675a40e7a9941195917cd23a" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:PJWwV9kaw4EV ;
-    schema:datePublished "1693" ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=4645> .
-
-adi:PJWwV9kaw4EV-Jvdncgt7eFZy a rdf:Statement ;
+adi:PJWwV9kaw4EV-E4NdK9wHXCQT a rdf:Statement ;
     wdt:P291 adi:edLFhkc6mVw6 ;
-    rdf:object "N71dbf7e072364a9da9a2ab096790af94" ;
+    rdf:object "N985965c9b4b8402fa110709423a9326d" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:PJWwV9kaw4EV ;
     schema:datePublished "1547" ;
     schema:url <https://edit16.iccu.sbn.it/titolo/CNCE000550> .
 
-adi:PJWwV9kaw4EV-f7AYJFVxrudE a rdf:Statement ;
+adi:PJWwV9kaw4EV-P8vScRAvW2Vj a rdf:Statement ;
+    bf:electronicLocator <https://books.google.be/books?id=SRA_cgAACAAJ> ;
+    bf:heldBy adi:AzUvH7dVAeqb ;
+    wdt:P291 adi:KRRRxZVRjFto ;
+    rdf:object "N4f9a2fc3be26461496bca6fb94ab3df7" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:PJWwV9kaw4EV ;
+    schema:datePublished "1693" ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=4645> .
+
+adi:PJWwV9kaw4EV-fBSXqLXdijET a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:dRHPyUVL26Qi ;
     rdf:predicate <> ;
     rdf:subject adi:PJWwV9kaw4EV .
 
-adi:PJWwV9kaw4EV-k6wz5HikhBKN a rdf:Statement ;
+adi:PJWwV9kaw4EV-nkgxo5C5kyqD a rdf:Statement ;
     bf:Note "Italian edition 1547" ;
     bf:Role adi:VWVDBDaC8szG ;
     rdf:object adi:fXijNpAr5BvS ;
@@ -50,7 +50,8 @@ adi:PJWwV9kaw4EV a rdfs:Resource ;
         adi:iWMn6FHJ2W74 ;
     dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE000550> ;
     dcterms:type "Book" ;
-    wdt:P1343 adi:7RXqy7fe5aHQ ;
+    wdt:P1343 adi:7RXqy7fe5aHQ,
+        adi:PbyQWrpKwFbd ;
     wdt:P31 adi:FoqX9WfTveaZ ;
     wdt:P870 adi:KAkMZBpLwrNE,
         adi:Rpi7M9nmjho7 ;

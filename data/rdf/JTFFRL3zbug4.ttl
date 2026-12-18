@@ -1,0 +1,51 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:JTFFRL3zbug4-6jjhghD48mjT a rdf:Statement ;
+    bf:Note "Supplimento delle piaceuoli, ingeniose, et argutissime lettere per Andrea Calmo" ;
+    bf:electronicLocator <https://books.google.it/books?id=6LvdnQBSzawC> ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N5efd08b705014cd7950644bfb1e2e9cd" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:JTFFRL3zbug4 ;
+    schema:datePublished "1552" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE008532> .
+
+adi:JTFFRL3zbug4-QmFjCi3tDdzp a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:nogU49CqvCeC ;
+    rdf:predicate <> ;
+    rdf:subject adi:JTFFRL3zbug4 .
+
+adi:JTFFRL3zbug4-hmHuB3iCYWpm a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=arFjvFV64YwC> ;
+    dcterms:publisher adi:M9zeFj5bMBG8 ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Ne2ca5ac61410459089178e4848f8af12" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:JTFFRL3zbug4 ;
+    schema:datePublished "1547" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE008520> .
+
+adi:JTFFRL3zbug4 a rdfs:Resource ;
+    rdfs:label "I piacevoli et ingeniosi discorsi di Andrea Calmo" ;
+    <> adi:nogU49CqvCeC,
+        "1547" ;
+    dc:subject adi:29wnKZRNaLcB,
+        adi:SkejS2gdGAbh,
+        adi:j8F7sYkZ7VeG,
+        adi:kbpMDDXvBnDh ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE008520> ;
+    dcterms:title "I piaceuoli et ingeniosi discorsi in piu lettere compresi, e ne la lingua antica uolgari dechiariti per Andrea Calmo" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:PuqZe83dC98B ;
+    wdt:P31 adi:FoqX9WfTveaZ,
+        adi:nJWWWdGAKDuN ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

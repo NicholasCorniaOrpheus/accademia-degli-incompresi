@@ -1,0 +1,46 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:bgBqF8SfKzrp-3FXGe56TRPdV a rdf:Statement ;
+    bf:Role adi:VWVDBDaC8szG ;
+    rdf:object adi:FMajZAbtZyLH ;
+    rdf:predicate <> ;
+    rdf:subject adi:bgBqF8SfKzrp .
+
+adi:bgBqF8SfKzrp-8LVYNLyJi5jE a rdf:Statement ;
+    dcterms:publisher adi:FMajZAbtZyLH ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N6e4803a6688b472b8cefbbdeec84e5e4" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:bgBqF8SfKzrp ;
+    schema:datePublished "1548" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE049218> .
+
+adi:bgBqF8SfKzrp-n3FoQ4EjxKDB a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:7Js6KNpDYJmX ;
+    rdf:predicate <> ;
+    rdf:subject adi:bgBqF8SfKzrp .
+
+adi:bgBqF8SfKzrp a rdfs:Resource ;
+    rdfs:label "La Republica nuovamente ritrovata, del governo dell'isola Eutopia" ;
+    <> adi:7Js6KNpDYJmX,
+        adi:FMajZAbtZyLH,
+        "1548" ;
+    dc:description "Italian translation of Thomas More's Utopia" ;
+    dc:subject adi:kht3kBwKqE6D ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE049218> ;
+    dcterms:title "La Republica nuouamente ritrouata, del gouerno dell'isola Eutopia, nella qual si vede nuoui modi di gouernare stati, reggier popoli, dar leggi a i senatori, con molta profondita di sapienza, storia non meno vtile che necessaria. Opera di Thomaso Moro cittadino di Londra" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:9FDosdrMeGwh ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:W9eRxiUsP4C5,
+        adi:bUguxUya4YGY .
+

@@ -1,0 +1,51 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:AoALFEFPvSEc-2iNfEV5bytvq a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:YXSurDyNHSdr ;
+    rdf:predicate <> ;
+    rdf:subject adi:AoALFEFPvSEc .
+
+adi:AoALFEFPvSEc-N8kGVLa4mFgs a rdf:Statement ;
+    bf:Note "Second edition reprint, with addition of one extra book." ;
+    bf:electronicLocator <https://www.google.be/books/edition/I_quattro_libri_de_la_humanit%C3%A0_di_Chris/RmY-AAAAcAAJ> ;
+    bf:heldBy adi:2Y4EHQevZNus ;
+    dcterms:publisher adi:KL2a3Eox62dw ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Na924eec695c34441b349f365ccd0ed24" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:AoALFEFPvSEc ;
+    schema:datePublished "1540" ;
+    schema:url <https://libcatalog.ugent.be/permalink/32RUG_INST/klssi4/alma990017619420409161> .
+
+adi:AoALFEFPvSEc-hsZJL4TPPVHR a rdf:Statement ;
+    dcterms:publisher adi:KL2a3Eox62dw ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N3c73f90321e54ed3b0424cb38462cd13" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:AoALFEFPvSEc ;
+    schema:datePublished "1535" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE002376> .
+
+adi:AoALFEFPvSEc a rdfs:Resource ;
+    rdfs:label "Humanita di Christo di m. Pietro Aretino" ;
+    <> adi:YXSurDyNHSdr,
+        "1535" ;
+    dc:subject adi:5HJWdrzniH6G,
+        adi:HJUa2ByTvcNt ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE002376> ;
+    dcterms:title "I tre libri de la Humanita di Christo di m. Pietro Aretino" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:9FDosdrMeGwh ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:8DvdSnc9KiTf .
+

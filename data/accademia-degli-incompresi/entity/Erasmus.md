@@ -12,6 +12,10 @@ member_of:
 occupation:
   - value: "[[philosopher]]"
 related_to:
+  - value: "[[Ortensio Lando]]"
+    relationship: "[[artistic legacy]]"
+    reference:
+      - "[[(Corsaro 1999)]]"
   - value: "[[Pietro Aretino]]"
     relationship: "[[artistic legacy]]"
     reference:

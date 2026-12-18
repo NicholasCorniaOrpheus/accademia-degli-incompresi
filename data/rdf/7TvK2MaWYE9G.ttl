@@ -7,22 +7,22 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:7TvK2MaWYE9G-MkY2kgn3zwY4 a rdf:Statement ;
+adi:7TvK2MaWYE9G-PCXyVuXuXvbV a rdf:Statement ;
+    bf:electronicLocator <https://www.google.be/books/edition/D_Angelica_di_M_Pietro_Aretino_due_primi/RkLk2QUtockC> ;
+    dcterms:publisher adi:mj2K9b6iwR6N ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N85cde097c8524ce2810a7bf0f9c769a5" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:7TvK2MaWYE9G ;
+    schema:datePublished "1536" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE002366> .
+
+adi:7TvK2MaWYE9G-SYTugEjtHZcB a rdf:Statement ;
     dcterms:references adi:9xgEcAx6rYjS ;
     wdt:P1480 adi:TaGGAqtcuLZx ;
     rdf:object "1536" ;
     rdf:predicate <> ;
     rdf:subject adi:7TvK2MaWYE9G .
-
-adi:7TvK2MaWYE9G-NLchh69deBeQ a rdf:Statement ;
-    bf:electronicLocator <https://www.google.be/books/edition/D_Angelica_di_M_Pietro_Aretino_due_primi/RkLk2QUtockC> ;
-    dcterms:publisher adi:mj2K9b6iwR6N ;
-    wdt:P291 adi:edLFhkc6mVw6 ;
-    rdf:object "N7c78a2aa51614fcd864e98345f219d5f" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:7TvK2MaWYE9G ;
-    schema:datePublished "1536" ;
-    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE002366> .
 
 adi:7TvK2MaWYE9G a rdfs:Resource ;
     rdfs:label "D'Angelica di m. Pietro Aretino due primi canti" ;

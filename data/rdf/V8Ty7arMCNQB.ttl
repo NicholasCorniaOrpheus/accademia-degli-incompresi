@@ -8,23 +8,23 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:V8Ty7arMCNQB-GK2mqrnBh8uP a rdf:Statement ;
+adi:V8Ty7arMCNQB-CM6UUBtya377 a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:FMajZAbtZyLH ;
+    rdf:predicate <> ;
+    rdf:subject adi:V8Ty7arMCNQB .
+
+adi:V8Ty7arMCNQB-UYRCgYtsiRM3 a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10163838> ;
     bf:heldBy adi:7zL92j8iLfbj ;
     dcterms:publisher adi:KL2a3Eox62dw ;
     wdt:P291 adi:edLFhkc6mVw6 ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10163838/manifest> ;
-    rdf:object "N62c6c526a2b1412aba76e2123c3676cd" ;
+    rdf:object "Ne536b6d5d0f345c2bfc88fb06318952c" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:V8Ty7arMCNQB ;
     schema:datePublished "1552" ;
     schema:url <https://edit16.iccu.sbn.it/titolo/CNCE017692> .
-
-adi:V8Ty7arMCNQB-btHnMuHm3Lr8 a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:FMajZAbtZyLH ;
-    rdf:predicate <> ;
-    rdf:subject adi:V8Ty7arMCNQB .
 
 adi:V8Ty7arMCNQB a rdfs:Resource ;
     rdfs:label "I marmi del Doni, academico peregrino" ;

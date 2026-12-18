@@ -1,0 +1,40 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:fNVzk5dDGd8M-FmhgAfm5KiwR a rdf:Statement ;
+    bf:electronicLocator <https://archive.org/details/bub_gb_FMbzkyDF9zsC> ;
+    dcterms:publisher adi:LduiVpTcuw5N ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    wdt:P6108 <https://iiif.archive.org/iiif/bub_gb_FMbzkyDF9zsC/manifest.json> ;
+    rdf:object "N6982d3a78c0842d5891655ee43b2592c" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:fNVzk5dDGd8M ;
+    schema:datePublished "1535" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE065118> .
+
+adi:fNVzk5dDGd8M-RXhendxgethZ a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:YXSurDyNHSdr ;
+    rdf:predicate <> ;
+    rdf:subject adi:fNVzk5dDGd8M .
+
+adi:fNVzk5dDGd8M a rdfs:Resource ;
+    rdfs:label "Tre primi canti di Marfisa del divino Pietro Aretino" ;
+    <> adi:GdXWhx79h26y,
+        adi:YXSurDyNHSdr,
+        "1535" ;
+    dc:subject adi:Z6udgtgZac9G ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE065118> ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:PbyQWrpKwFbd ;
+    wdt:P31 adi:jyhTvZZ4D7Fy ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:Nt4dosSJwsTJ .
+

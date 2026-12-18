@@ -1,0 +1,47 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:LwrohQMfzoY7-HyLQpqntC22G a rdf:Statement ;
+    bf:electronicLocator <https://www.google.be/books/edition/L_arte_poetica_del_sig_Antonio_Minturno/G0AkyaUx6u8C> ;
+    dcterms:publisher adi:aXaYa9AT8HP7 ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N8bcc6f72b0a34bf6b2444912a825f327" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:LwrohQMfzoY7 ;
+    schema:datePublished "1564" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE039536> .
+
+adi:LwrohQMfzoY7-VFLJWDyRWxm4 a rdf:Statement ;
+    dcterms:publisher adi:aXaYa9AT8HP7 ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N3498007eb1ab44a4b01d8a944af7ecfc" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:LwrohQMfzoY7 ;
+    schema:datePublished "1563" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE059706> .
+
+adi:LwrohQMfzoY7-i7vbesYexAHS a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:FtwTVHrrj6nw ;
+    rdf:predicate <> ;
+    rdf:subject adi:LwrohQMfzoY7 .
+
+adi:LwrohQMfzoY7 a rdfs:Resource ;
+    rdfs:label "L'arte poetica del sig. Antonio Minturno" ;
+    <> adi:FtwTVHrrj6nw,
+        "1563" ;
+    dc:subject adi:9QZ6MpiNNFjR,
+        adi:Rpi7M9nmjho7 ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE059706> ;
+    dcterms:title "L'arte poetica del sig. Antonio Minturno, nella quale si contengono i precetti heroici, tragici, comici, satyrici, e d'ogni altra poesia: con la dottrina de' sonetti, canzoni, & ogni sorte di rime thoscane, dove s'insegna il modo, che tenne il Petrarca nelle sue opere ... Con le postille del dottor Valuassori .." ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:hReeUxU4MvTW ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

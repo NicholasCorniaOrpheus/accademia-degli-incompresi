@@ -10,6 +10,7 @@ described_by_source:
   - "[[(McNeil 1995)]]"
   - "[[(Sorrentini 2015)]]"
   - "[[(Campbell 2018)]]"
+  - "[[(Ferrone 2014)]]"
 image: https://upload.wikimedia.org/wikipedia/commons/e/e4/Rime_d%27Isabella_Andreini_1603%2C_frontispiece%2C_engraved_portrait_-_Gallica_2014_%28adjusted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
 aliases:
   - Isabella Canali Andreini
@@ -31,6 +32,20 @@ occupation:
   - value: "[[poet]]"
   - value: "[[actor]]"
 related_to:
+  - value: "[[Gabriello Chiabrera]]"
+    relationship: "[[correspondent]]"
+    reference:
+      - "[[(Ferrone 2014)]]"
+  - value: "[[Giambattista Marino]]"
+    relationship: "[[correspondent]]"
+    reference:
+      - "[[(Ferrone 2014)]]"
+  - value: "[[Torquato Tasso]]"
+    relationship: "[[correspondent]]"
+    reference:
+      - "[[(Ferrone 2014)]]"
+  - value: "[[Francesco Andreini]]"
+    relationship: "[[spouse]]"
   - value: "[[Giambattista Andreini]]"
     relationship: "[[parent]]"
 notable_work:

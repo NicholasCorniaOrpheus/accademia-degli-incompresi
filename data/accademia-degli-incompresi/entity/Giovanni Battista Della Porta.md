@@ -16,6 +16,9 @@ gender: "[[male]]"
 work_location:
   - value: "[[Napoli]]"
 member_of:
+  - value: "[[Accademia dei Lincei di Roma]]"
+    reference:
+      - "[[(Clericuzio 2005)]]"
 occupation:
   - value: "[[philosopher]]"
 related_to:

@@ -5,6 +5,7 @@ description:
 identifier:
   - https://edit16.iccu.sbn.it/titolo/CNCE003327
 described_by_source:
+  - "[[(Pignatti 1999)]]"
 image:
 aliases:
 instance_of:
@@ -33,6 +34,7 @@ contributor:
     value: "[[Dionigi Atanagi]]"
 subject:
   - "[[epistolary network]]"
+  - "[[epistolary literature]]"
 based_on:
 catalog_identifier:
 has_part:

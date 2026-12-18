@@ -8,30 +8,30 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:jCi6MExDHxbR-Fpd2sHrjugoX a rdf:Statement ;
+adi:jCi6MExDHxbR-2BkdaQRZRJpc a rdf:Statement ;
+    bf:electronicLocator <https://sourcelibrary.org/book/jocus-severus-maier/page/69b18aa2c4be2cdd0edc87ea> ;
+    bf:heldBy adi:SAbJgKrWpRYN ;
+    wdt:P291 adi:KRRRxZVRjFto ;
+    rdf:object "N578ea7db6b3349fc992a25707e05453e" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:jCi6MExDHxbR ;
+    schema:datePublished "1617" .
+
+adi:jCi6MExDHxbR-PtRpGXqGMkNL a rdf:Statement ;
     bf:electronicLocator <https://archive.org/details/jocvssevervshoce00maie> ;
     bf:heldBy adi:GQ2cDPWxBAg5 ;
     wdt:P291 adi:KRRRxZVRjFto ;
     wdt:P6108 <https://iiif.archive.org/iiif/jocvssevervshoce00maie/manifest.json> ;
-    rdf:object "N50cf21d132a24918a96b003154a22ff7" ;
+    rdf:object "N43acf66acea645dd81ec74b9235d2e1a" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:jCi6MExDHxbR ;
     schema:datePublished "1617" .
 
-adi:jCi6MExDHxbR-ap4vSmNjmBsz a rdf:Statement ;
+adi:jCi6MExDHxbR-jFPwDGZ4ErgW a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:U2DCbnWGRibv ;
     rdf:predicate <> ;
     rdf:subject adi:jCi6MExDHxbR .
-
-adi:jCi6MExDHxbR-gbH2hSNQHFAs a rdf:Statement ;
-    bf:electronicLocator <https://sourcelibrary.org/book/jocus-severus-maier/page/69b18aa2c4be2cdd0edc87ea> ;
-    bf:heldBy adi:SAbJgKrWpRYN ;
-    wdt:P291 adi:KRRRxZVRjFto ;
-    rdf:object "N9f8c383a99414ab09ef3fc6a0cc458da" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:jCi6MExDHxbR ;
-    schema:datePublished "1617" .
 
 adi:jCi6MExDHxbR a rdfs:Resource ;
     rdfs:label "Jocus Severus" ;

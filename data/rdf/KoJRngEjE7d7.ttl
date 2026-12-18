@@ -9,19 +9,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:KoJRngEjE7d7-QPAuWqhQqw2B a rdf:Statement ;
+adi:KoJRngEjE7d7-Y7sd8nz5Uadh a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:LiFFXxCY6ueT ;
+    rdf:predicate <> ;
+    rdf:subject adi:KoJRngEjE7d7 .
+
+adi:KoJRngEjE7d7-efy8WPisFv24 a rdf:Statement ;
     rdf:object adi:exrSSpj73NMW ;
     rdf:predicate <> ;
     rdf:subject adi:KoJRngEjE7d7 ;
     ns1:P304 "95" ;
     ns1:P958 "Musica. Alla M. Illustre Signora Contessa D. Ismeria Alberti Sareghi. Cesare Rinaldi." ;
     schema:volumeNumber "4" .
-
-adi:KoJRngEjE7d7-UVbDB5aim4Dw a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:LiFFXxCY6ueT ;
-    rdf:predicate <> ;
-    rdf:subject adi:KoJRngEjE7d7 .
 
 adi:KoJRngEjE7d7 a rdfs:Resource ;
     rdfs:label "Canta Urania la parte" ;

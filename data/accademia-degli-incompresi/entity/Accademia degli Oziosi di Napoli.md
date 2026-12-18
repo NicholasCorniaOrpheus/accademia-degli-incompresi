@@ -5,6 +5,7 @@ description:
 identifier:
 described_by_source:
   - "[[(Gianfrancesco 2010)]]"
+  - "[[(Larson 1983)]]"
 image:
 aliases:
 instance_of:

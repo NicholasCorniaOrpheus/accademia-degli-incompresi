@@ -1,5 +1,9 @@
 ---
 class: Book
+identifier:
+  - https://edit16.iccu.sbn.it/titolo/CNCE059259
+described_by_source:
+  - "[[(Feldman 1991)]]"
 instance_of:
   - "[[short story collection]]"
 title: I diporti di m. Girolamo Parabosco. Con gli suoi enigmi di nuouo agiontiui. Et nouamente ristampati et diligentissimamente reuisti
@@ -29,6 +33,4 @@ based_on:
 catalog_identifier:
 has_part:
 depicts:
-identifier:
-  - https://edit16.iccu.sbn.it/titolo/CNCE059259
 ---

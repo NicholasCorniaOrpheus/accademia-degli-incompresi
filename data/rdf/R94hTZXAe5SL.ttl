@@ -1,0 +1,45 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:R94hTZXAe5SL-2Rkggj5HBbjg a rdf:Statement ;
+    dcterms:references adi:ECeAs2wMuiNL ;
+    rdf:object "1545" ;
+    rdf:predicate <> ;
+    rdf:subject adi:R94hTZXAe5SL .
+
+adi:R94hTZXAe5SL-AV6k6YMXHJf2 a rdf:Statement ;
+    dcterms:publisher adi:NkYYXe4ZC5pJ ;
+    wdt:P291 adi:LnLRbVqFDStg ;
+    rdf:object "Ncc216a7bc01d4d3394e0bd38d5a11028" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:R94hTZXAe5SL ;
+    schema:datePublished "1570" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE027468> .
+
+adi:R94hTZXAe5SL-Zi5Aay8r75qb a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:nxKr8DXPp5ka ;
+    rdf:predicate <> ;
+    rdf:subject adi:R94hTZXAe5SL .
+
+adi:R94hTZXAe5SL a rdfs:Resource ;
+    rdfs:label "Quattro libri della lingua toscana Di m. Bernardino Tomitano" ;
+    <> adi:nxKr8DXPp5ka ;
+    dc:subject adi:9QZ6MpiNNFjR,
+        adi:AkBoSVJHEEqH,
+        adi:RDhZ3oHJGmJH,
+        adi:Rpi7M9nmjho7,
+        adi:SkejS2gdGAbh ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE027468> ;
+    dcterms:title "Quattro libri della lingua thoscana. Di m. Bernardino Tomitano. Oue si proua la philosophia esser necessaria al perfetto oratore, et poeta con due libri nuouamente aggionti, de i precetti richiesti à lo scriuere, et parlar con eloquenza" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:X6yGKRZ5QnUB ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

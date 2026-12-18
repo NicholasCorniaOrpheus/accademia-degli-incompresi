@@ -7,21 +7,21 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:7E4FmQxkG7ku-6xWCquVWNag8 a rdf:Statement ;
+adi:7E4FmQxkG7ku-Hm3grFg3tWfw a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:Na6f3aeafdb09465d9e425c2a755a6d25 ;
+    rdf:predicate <> ;
+    rdf:subject adi:7E4FmQxkG7ku .
+
+adi:7E4FmQxkG7ku-XG3NKPsaEvPD a rdf:Statement ;
     bf:electronicLocator <https://www.britishmuseum.org/collection/object/P_1896-0501-147> ;
     bf:heldBy adi:e2JCsxckr6MB ;
     dcterms:publisher adi:Gy73rVDygbet ;
     wdt:P291 adi:m5jx85vV2PXo ;
-    rdf:object "Ne2af076d09ab462dbdbd49132b556814" ;
+    rdf:object "N574ed2d09e114e37a0b783646f2ccb7a" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:7E4FmQxkG7ku ;
     schema:url <https://www.britishmuseum.org/collection/object/P_1896-0501-147> .
-
-adi:7E4FmQxkG7ku-oH2chiRAuXdt a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:Ne2167b22c7a84dd4a2176f14e91955d1 ;
-    rdf:predicate <> ;
-    rdf:subject adi:7E4FmQxkG7ku .
 
 adi:7E4FmQxkG7ku a rdfs:Resource ;
     rdfs:label "Tarocchini (Mitelli)" ;

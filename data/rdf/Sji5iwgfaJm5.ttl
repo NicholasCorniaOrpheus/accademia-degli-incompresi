@@ -1,0 +1,35 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:Sji5iwgfaJm5-FbdkS9gLotgZ a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:Fas4LiyE5uzU ;
+    rdf:predicate <> ;
+    rdf:subject adi:Sji5iwgfaJm5 .
+
+adi:Sji5iwgfaJm5-YmupZrhqngzL a rdf:Statement ;
+    bf:electronicLocator <https://www.google.be/books/edition/Mirtilla_pastorale_d_Isabella_Andreini_C/XLLs5g_SVJgC> ;
+    wdt:P291 adi:JE4qx5PTzpnN ;
+    rdf:object "Nb576a5f5744d43268ddf25512ac0416a" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:Sji5iwgfaJm5 ;
+    schema:datePublished "1588" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE001708> .
+
+adi:Sji5iwgfaJm5 a rdfs:Resource ;
+    rdfs:label "Mirtilla. Pastorale d'Isabella Andreini" ;
+    <> adi:Fas4LiyE5uzU,
+        "1588" ;
+    dc:subject adi:5RYVLh7yR4s6 ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE001708> ;
+    dcterms:title "Mirtilla. Pastorale d'Isabella Andreini comica gelosa" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:fiiDAN7KBGXG ;
+    wdt:P31 adi:8s6nPidcEXTz .
+

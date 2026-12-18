@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:fBEwKhERmTC4-7hQMcxvUXkBt a rdf:Statement ;
+adi:fBEwKhERmTC4-4sJpaFfh43nz a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:kqch7g9zcx3C ;
+    rdf:predicate <> ;
+    rdf:subject adi:fBEwKhERmTC4 .
+
+adi:fBEwKhERmTC4-e9e8KfmCnESd a rdf:Statement ;
     bf:Role adi:CgtXMynJGovX ;
     rdf:object adi:aSNuQtrtkhKb ;
     rdf:predicate <> ;
     rdf:subject adi:fBEwKhERmTC4 .
 
-adi:fBEwKhERmTC4-cgeqBCsJtwWv a rdf:Statement ;
+adi:fBEwKhERmTC4-fCguTupBjhLk a rdf:Statement ;
     bf:electronicLocator <https://www.google.be/books/edition/_/ezPNQ5j0YUcC> ;
     wdt:P291 adi:mT3aY8t7yatb ;
-    rdf:object "Nd3685b574d6743cda1536a035c58ba16" ;
+    rdf:object "Ne77dc2f386ef471382895a3eec2c1248" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:fBEwKhERmTC4 ;
     schema:datePublished "1640" ;
     schema:url <http://id.sbn.it/bid/CFIE004827> .
-
-adi:fBEwKhERmTC4-f95imruGCGkQ a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:kqch7g9zcx3C ;
-    rdf:predicate <> ;
-    rdf:subject adi:fBEwKhERmTC4 .
 
 adi:fBEwKhERmTC4 a rdfs:Resource ;
     rdfs:label "Ascanio errante" ;

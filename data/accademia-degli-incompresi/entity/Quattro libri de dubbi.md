@@ -6,6 +6,7 @@ identifier:
   - https://edit16.iccu.sbn.it/titolo/CNCE027028
 described_by_source:
   - "[[(Faini 2020)]]"
+  - "[[(Corsaro 1999)]]"
 image:
 aliases:
 instance_of:

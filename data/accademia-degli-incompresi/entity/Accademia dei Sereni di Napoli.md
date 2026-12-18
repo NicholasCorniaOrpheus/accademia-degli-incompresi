@@ -5,6 +5,7 @@ description:
 identifier:
 described_by_source:
   - "[[(Faini 2020)]]"
+  - "[[(Larson 1983)]]"
 image:
 aliases:
 instance_of:
@@ -16,6 +17,8 @@ location:
 official_website:
 catalog_identifier:
 member:
+  - reference:
+      - "[[(Larson 1983)]]"
 interested_in:
 notable_work:
 related_to:

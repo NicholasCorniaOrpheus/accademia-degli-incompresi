@@ -6,6 +6,7 @@ identifier:
   - http://www.wikidata.org/entity/Q19862442
 described_by_source:
   - "[[(Romano 1999)]]"
+  - "[[(Corsaro 1999)]]"
 image:
 aliases:
 instance_of:
@@ -35,6 +36,7 @@ interested_in:
   - value: "[[heterodoxy]]"
     reference:
       - "[[(Romano 1999)]]"
+      - "[[(Corsaro 1999)]]"
 catalog_identifier:
 present_in_work:
 ---

@@ -1,0 +1,43 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:W5f76L52iw85-EAhmubjvEwvw a rdf:Statement ;
+    dcterms:references adi:fiiDAN7KBGXG ;
+    rdf:object adi:GdXWhx79h26y ;
+    rdf:predicate <> ;
+    rdf:subject adi:W5f76L52iw85 .
+
+adi:W5f76L52iw85-Q5mQUuvGxKGX a rdf:Statement ;
+    wdt:P291 adi:RFFMqXMnRXik ;
+    rdf:object "Nbe66a5ce902c4b18a0efd616767c5992" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:W5f76L52iw85 ;
+    schema:datePublished "1624" ;
+    schema:url <https://id.sbn.it/bid/RMRE008935> .
+
+adi:W5f76L52iw85-dtUN5xXBKpNe a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:7uc3HpANhgwB ;
+    rdf:predicate <> ;
+    rdf:subject adi:W5f76L52iw85 .
+
+adi:W5f76L52iw85 a rdfs:Resource ;
+    rdfs:label "La cortesia di Leone, e di Ruggiero con la morte di Rodomonte" ;
+    <> adi:7uc3HpANhgwB,
+        adi:GdXWhx79h26y,
+        "1624" ;
+    dcterms:identifier <https://id.sbn.it/bid/RMRE008935> ;
+    dcterms:title "La cortesia di Leone, e di Ruggiero con la morte di Rodomonte Suggetto cauato dall'Ariosto, e ridotto in stile rappresentatiuo, per Siluio Fiorillo, fra comici detto il Capitan Mattamoros. Dedicata all'illustriss. & reuerendiss. sig. il sig. d. Francesco Peretti abbate di Chiaraualle & c" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:fiiDAN7KBGXG ;
+    wdt:P31 adi:nR5FxU5FRPkD ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:ALtVUbPUXate,
+        adi:oAXmbd724Lv6 .
+

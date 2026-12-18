@@ -1,0 +1,39 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:YWSQydANZurz-JxywpY4jUJ67 a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:LrubWg7rmPup ;
+    rdf:predicate <> ;
+    rdf:subject adi:YWSQydANZurz .
+
+adi:YWSQydANZurz-bckdAie6Robp a rdf:Statement ;
+    bf:electronicLocator <https://books.google.be/books?id=lCyZ60HfhAwC> ;
+    wdt:P291 adi:ADjceYT8WEN6 ;
+    rdf:object "N3f6bc77a051948019a9febc7be2ce67b" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:YWSQydANZurz ;
+    schema:datePublished "1649" ;
+    schema:url <https://id.sbn.it/bid/UM1E012614> .
+
+adi:YWSQydANZurz a rdfs:Resource ;
+    rdfs:label "Proteo legato descritto dal conte Ottavio Brembato. Libri quattro" ;
+    <> adi:LrubWg7rmPup,
+        "1649" ;
+    dc:subject adi:25aVTU3ikP69,
+        adi:8Y6NAvRmdtq6,
+        adi:bxtQcQpdXsKm ;
+    dcterms:identifier <https://id.sbn.it/bid/UM1E012614> ;
+    dcterms:title "Proteo legato descritto dal conte Ottavio Brembato. Libri quattro" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:dL2X9Z4URcNU ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    ns1:P180 adi:mLHhEN8pMtct .
+

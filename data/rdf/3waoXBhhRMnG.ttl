@@ -7,27 +7,27 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:3waoXBhhRMnG-HAN8z6AQSnX5 a rdf:Statement ;
+adi:3waoXBhhRMnG-NF5jDTArHiXa a rdf:Statement ;
+    bf:electronicLocator <https://books.google.be/books?id=0JwRuNqG4kAC> ;
+    dcterms:publisher adi:Jd4syX5mnmQY ;
+    wdt:P291 adi:mT3aY8t7yatb ;
+    rdf:object "N382452d73e014765bb151037f01e262d" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:3waoXBhhRMnG ;
+    schema:datePublished "1610" ;
+    schema:url <http://id.sbn.it/bid/CFIE041195> .
+
+adi:3waoXBhhRMnG-RQXxFDqa3GXV a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:97mbKPeJxsy2 ;
     rdf:predicate <> ;
     rdf:subject adi:3waoXBhhRMnG .
 
-adi:3waoXBhhRMnG-TGzjL68ybG88 a rdf:Statement ;
+adi:3waoXBhhRMnG-VspnToJVyMmW a rdf:Statement ;
     bf:Role adi:CgtXMynJGovX ;
     rdf:object adi:M4sAGJio9XZE ;
     rdf:predicate <> ;
     rdf:subject adi:3waoXBhhRMnG .
-
-adi:3waoXBhhRMnG-j2J5gJfbWzMN a rdf:Statement ;
-    bf:electronicLocator <https://books.google.be/books?id=0JwRuNqG4kAC> ;
-    dcterms:publisher adi:Jd4syX5mnmQY ;
-    wdt:P291 adi:mT3aY8t7yatb ;
-    rdf:object "Nf6f53518c0d247338fd8369254b7baa7" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:3waoXBhhRMnG ;
-    schema:datePublished "1610" ;
-    schema:url <http://id.sbn.it/bid/CFIE041195> .
 
 adi:3waoXBhhRMnG a rdfs:Resource ;
     rdfs:label "La famosa disputa fatta tra l'armi, e le lettere con la definizione, quali di loro cedino in nobiltà" ;

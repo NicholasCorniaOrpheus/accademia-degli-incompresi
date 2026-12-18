@@ -8,28 +8,28 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:ehGymEMH8vKv-U2ddp72PQYbc a rdf:Statement ;
+adi:ehGymEMH8vKv-LBzfe9cfPvUy a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/de/view/bsb10861687> ;
     bf:heldBy adi:7zL92j8iLfbj ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10861687/manifest> ;
-    rdf:object "Na5582b46857944ce901f41c23a40052a" ;
+    rdf:object "N778abb34642d4bd889e2557b2a3164fa" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:ehGymEMH8vKv ;
     schema:datePublished "1616" .
 
-adi:ehGymEMH8vKv-jzDBVq72n3us a rdf:Statement ;
+adi:ehGymEMH8vKv-jWaP58XCuyEA a rdf:Statement ;
+    bf:electronicLocator <https://sourcelibrary.org/book/lusus-serius-quo-hermes-sive-mercurius-rex-mundanorum-maier/page/69b51d60261c58d636649f14> ;
+    bf:heldBy adi:SAbJgKrWpRYN ;
+    rdf:object "Nf9ab2a3cfc4445efa6d51b950c748aae" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:ehGymEMH8vKv ;
+    schema:datePublished "1616" .
+
+adi:ehGymEMH8vKv-kM2kS5K2ABPn a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:U2DCbnWGRibv ;
     rdf:predicate <> ;
     rdf:subject adi:ehGymEMH8vKv .
-
-adi:ehGymEMH8vKv-n8MiMfBCeic6 a rdf:Statement ;
-    bf:electronicLocator <https://sourcelibrary.org/book/lusus-serius-quo-hermes-sive-mercurius-rex-mundanorum-maier/page/69b51d60261c58d636649f14> ;
-    bf:heldBy adi:SAbJgKrWpRYN ;
-    rdf:object "Ndbb2fb54cde34430ba2ad48055a60233" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:ehGymEMH8vKv ;
-    schema:datePublished "1616" .
 
 adi:ehGymEMH8vKv a rdfs:Resource ;
     rdfs:label "Lusus serius quo Hermes sive Mercurius Rex mundanorum omnium sub homine existentium" ;

@@ -7,15 +7,27 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:YXSurDyNHSdr-FccrubQ4fNBG a rdf:Statement ;
+adi:YXSurDyNHSdr-8QoALYZpS9TJ a rdf:Statement ;
+    bf:heldBy adi:ax9MhV3Kc6At ;
+    rdf:object "9231" ;
+    rdf:predicate <> ;
+    rdf:subject adi:YXSurDyNHSdr .
+
+adi:YXSurDyNHSdr-9UeA8xPW7PPe a rdf:Statement ;
+    dcterms:references adi:PbyQWrpKwFbd ;
+    rdf:object adi:hbLMcBia2woA ;
+    rdf:predicate <> ;
+    rdf:subject adi:YXSurDyNHSdr .
+
+adi:YXSurDyNHSdr-HSmoxFioLtva a rdf:Statement ;
     dcterms:references adi:ax9MhV3Kc6At ;
     rdf:object adi:NHx6kTUABgvu ;
     rdf:predicate <> ;
     rdf:subject adi:YXSurDyNHSdr .
 
-adi:YXSurDyNHSdr-RtYWYMpA3pw4 a rdf:Statement ;
-    bf:heldBy adi:ax9MhV3Kc6At ;
-    rdf:object "9231" ;
+adi:YXSurDyNHSdr-ZfrPZnrY7H2D a rdf:Statement ;
+    dcterms:references adi:PbyQWrpKwFbd ;
+    rdf:object adi:edLFhkc6mVw6 ;
     rdf:predicate <> ;
     rdf:subject adi:YXSurDyNHSdr .
 
@@ -23,9 +35,12 @@ adi:YXSurDyNHSdr a rdfs:Resource ;
     rdfs:label "Pietro Aretino" ;
     <> adi:FEP2RHUGTuJR,
         adi:NHx6kTUABgvu,
+        adi:edLFhkc6mVw6,
+        adi:hbLMcBia2woA,
         "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/FMajZAbtZyLH" ;
     dcterms:identifier <http://www.wikidata.org/entity/Q296272> ;
     dcterms:type "Agent" ;
+    wdt:P1343 adi:9FDosdrMeGwh ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     skos:altLabel "Flagello dei principi" ;
     schema:gender adi:8UjQ7UabobgD .

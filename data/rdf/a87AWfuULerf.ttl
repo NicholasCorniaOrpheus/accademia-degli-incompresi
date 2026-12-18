@@ -1,0 +1,35 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:a87AWfuULerf-F6tydpB9tfxz a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:kVRUrFxEDXKw ;
+    rdf:predicate <> ;
+    rdf:subject adi:a87AWfuULerf .
+
+adi:a87AWfuULerf-ZiVCbBEtaRT4 a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=R1bSPNytlJ4C> ;
+    dcterms:publisher adi:Nrc7Q9qSQkVj ;
+    wdt:P291 adi:mT3aY8t7yatb ;
+    rdf:object "N0410e79b0cb848d1be1f939c2fcd0419" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:a87AWfuULerf ;
+    schema:datePublished "1568" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE045635> .
+
+adi:a87AWfuULerf a rdfs:Resource ;
+    rdfs:label "Della pronunzia toscana d'Orazio Lombardelli" ;
+    <> adi:kVRUrFxEDXKw,
+        "1568" ;
+    dc:subject adi:Rpi7M9nmjho7 ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE045635> ;
+    dcterms:type "Book" ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

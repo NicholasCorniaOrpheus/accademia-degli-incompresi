@@ -8,20 +8,20 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:4YbPPZCqnPUq-Z9yaPPuP2rNy a rdf:Statement ;
+adi:4YbPPZCqnPUq-4EqbUHwTVmp8 a rdf:Statement ;
+    bf:electronicLocator <https://sourcelibrary.org/book/istoria-e-dimostrazioni-intorno-alle-macchie-solari-galilei/page/69b1c654edda7fb64e1a0ece> ;
+    bf:heldBy adi:SAbJgKrWpRYN ;
+    wdt:P291 adi:hbLMcBia2woA ;
+    rdf:object "N8f74cf0c65694d3d916863971f0ad264" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:4YbPPZCqnPUq ;
+    schema:datePublished "1613" .
+
+adi:4YbPPZCqnPUq-J9Fo6rXHzp35 a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:BQGz5xntAdzr ;
     rdf:predicate <> ;
     rdf:subject adi:4YbPPZCqnPUq .
-
-adi:4YbPPZCqnPUq-jDpWBgk7K3Ya a rdf:Statement ;
-    bf:electronicLocator <https://sourcelibrary.org/book/istoria-e-dimostrazioni-intorno-alle-macchie-solari-galilei/page/69b1c654edda7fb64e1a0ece> ;
-    bf:heldBy adi:SAbJgKrWpRYN ;
-    wdt:P291 adi:hbLMcBia2woA ;
-    rdf:object "Nf399ec98353841efa238c8b3c0ebee2a" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:4YbPPZCqnPUq ;
-    schema:datePublished "1613" .
 
 adi:4YbPPZCqnPUq a rdfs:Resource ;
     rdfs:label "Istoria e Dimostrazioni intorno alle Macchie Solari" ;

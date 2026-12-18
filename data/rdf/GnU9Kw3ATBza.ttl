@@ -1,0 +1,26 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:GnU9Kw3ATBza-3rcAesRsDVim a rdf:Statement ;
+    dcterms:references adi:ax9MhV3Kc6At ;
+    rdf:object "E spe in spem" ;
+    rdf:predicate <> ;
+    rdf:subject adi:GnU9Kw3ATBza .
+
+adi:GnU9Kw3ATBza-V9w38Jfc2wEi a rdf:Statement ;
+    bf:heldBy adi:ax9MhV3Kc6At ;
+    rdf:object "486" ;
+    rdf:predicate <> ;
+    rdf:subject adi:GnU9Kw3ATBza .
+
+adi:GnU9Kw3ATBza a rdfs:Resource ;
+    rdfs:label "Accademia del Viridario di Bologna" ;
+    <> adi:m5jx85vV2PXo,
+        "1511" ;
+    dcterms:type "Organisation" ;
+    wdt:P31 adi:mhxiWoDeBKmm .
+

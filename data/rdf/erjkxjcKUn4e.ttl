@@ -1,0 +1,86 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:erjkxjcKUn4e-6NuENJ3TT8KZ a rdf:Statement ;
+    bf:electronicLocator <https://stimmbuecher.digitale-sammlungen.de/view?id=bsb00071785> ;
+    bf:heldBy adi:7zL92j8iLfbj ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00071785/manifest> ;
+    rdf:object "Nb152f263733244058a138f7fa4979e55" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:erjkxjcKUn4e ;
+    schema:datePublished "1569" ;
+    schema:url <https://id.sbn.it/bid/LO11733337> .
+
+adi:erjkxjcKUn4e-7bJ9CyEuwfrH a rdf:Statement ;
+    bf:Role adi:HgaJFMird2sb ;
+    rdf:object adi:eaa8WQahyAus ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e-7g5LtEGieiSS a rdf:Statement ;
+    bf:Role adi:HgaJFMird2sb ;
+    rdf:object adi:NW22VDs68pXz ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e-FxQKZc5XEdoh a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/SQnmLDT4awGE" ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e-HthY8cAFV8as a rdf:Statement ;
+    bf:Role adi:HgaJFMird2sb ;
+    rdf:object adi:5DMSdMWBorcH ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e-RqkmtLx3k5V2 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/i2Vc3fuEVrm5" ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e-dUJfEVWR4SuL a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/bGKBYyihrFYQ" ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e-gjKiqvwy2DWb a rdf:Statement ;
+    bf:Role adi:WmxGq9NZGSDT ;
+    rdf:object adi:bm2f9vWsABQT ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e-myrSJhJepSVj a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/ZBrLJpP5FjjZ" ;
+    rdf:predicate <> ;
+    rdf:subject adi:erjkxjcKUn4e .
+
+adi:erjkxjcKUn4e a rdfs:Resource ;
+    rdfs:label "La eletta di tutta la musica intitolata corona di diversi, novamente stampata, libro primo" ;
+    <> adi:5DMSdMWBorcH,
+        adi:NW22VDs68pXz,
+        adi:bm2f9vWsABQT,
+        adi:eaa8WQahyAus,
+        "1569" ;
+    dc:subject adi:5kTufm84drrw ;
+    dcterms:identifier <https://id.sbn.it/bid/LO11733337>,
+        <https://repim.itatti.harvard.edu/resource/?uri=http://repim.unibo.it/resource/BOOK/NV51530010>,
+        <https://rism.online/sources/993120474> ;
+    dcterms:title "La eletta di tutta la musica intitolata corona di diversi, novamente stampata, libro primo" ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P1343 adi:MZXypUcEkwv4,
+        adi:krJNW7CuZmu4 ;
+    wdt:P31 adi:WoXXLHXBBLj4 ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

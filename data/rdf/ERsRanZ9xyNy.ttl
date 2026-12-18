@@ -1,0 +1,32 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:ERsRanZ9xyNy-KPgb6Th6cJ9E a rdf:Statement ;
+    rdf:object adi:5AaYgSooZDn8 ;
+    rdf:predicate <> ;
+    rdf:subject adi:ERsRanZ9xyNy ;
+    schema:OrganizationRole adi:VQtqbRoGY6GZ .
+
+adi:ERsRanZ9xyNy-ZRFqFPGQVKBs a rdf:Statement ;
+    bf:heldBy adi:ax9MhV3Kc6At ;
+    rdf:object "19124" ;
+    rdf:predicate <> ;
+    rdf:subject adi:ERsRanZ9xyNy .
+
+adi:ERsRanZ9xyNy a rdfs:Resource ;
+    rdfs:label "Federico Cesi" ;
+    <> adi:5AaYgSooZDn8,
+        adi:cJ4AZvHTtb9D,
+        adi:hbLMcBia2woA,
+        "https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/BQGz5xntAdzr" ;
+    dcterms:identifier <http://www.wikidata.org/entity/Q322023> ;
+    dcterms:type "Agent" ;
+    wdt:P1343 adi:G93vjKn4MBtn ;
+    wdt:P31 adi:7QQEUQkpdvkV ;
+    schema:gender adi:8UjQ7UabobgD .
+

@@ -7,25 +7,34 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:NTXVtd24wHkv-U3orZmZHocjz a rdf:Statement ;
+adi:NTXVtd24wHkv-6yrzx3BSYhiH a rdf:Statement ;
+    dcterms:references adi:ieJs49RBeEXp ;
+    rdf:object adi:HJUa2ByTvcNt ;
+    rdf:predicate <> ;
+    rdf:subject adi:NTXVtd24wHkv .
+
+adi:NTXVtd24wHkv-DEn2ji2cgGFK a rdf:Statement ;
     bf:heldBy adi:ax9MhV3Kc6At ;
     rdf:object "20474" ;
     rdf:predicate <> ;
     rdf:subject adi:NTXVtd24wHkv .
 
-adi:NTXVtd24wHkv-XurVZnQHLLG9 a rdf:Statement ;
-    dcterms:references adi:ieJs49RBeEXp ;
-    rdf:object adi:HJUa2ByTvcNt ;
+adi:NTXVtd24wHkv-WX8er7yVxr34 a rdf:Statement ;
+    dcterms:references adi:9FDosdrMeGwh ;
+    rdf:object adi:Gqutva9kCsNH ;
     rdf:predicate <> ;
     rdf:subject adi:NTXVtd24wHkv .
 
 adi:NTXVtd24wHkv a rdfs:Resource ;
     rdfs:label "Ortensio Lando" ;
     <> adi:EAJhF5MxB36o,
+        adi:Gqutva9kCsNH,
         adi:HJUa2ByTvcNt,
         adi:NiTWoVWgRtNj ;
     dcterms:identifier ns1:Q1257744 ;
     dcterms:type "Agent" ;
+    wdt:P1343 adi:9FDosdrMeGwh,
+        adi:PbyQWrpKwFbd ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     ns1:P800 adi:JPAwbQVi4ZnN ;
     schema:gender adi:8UjQ7UabobgD .

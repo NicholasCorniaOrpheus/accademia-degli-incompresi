@@ -1,0 +1,36 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:9L87qMe7ha8J-JhYd5K2ZEEvb a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:EoKz54c6NJUK ;
+    rdf:predicate <> ;
+    rdf:subject adi:9L87qMe7ha8J .
+
+adi:9L87qMe7ha8J-QQo7wj9Ycbvy a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=NKGdyKVRRYMC> ;
+    dcterms:publisher adi:e9yrB62dopUn ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Ne94fa150dbbf4c58990f605ef31df114" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:9L87qMe7ha8J ;
+    schema:datePublished "1547" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE045607> .
+
+adi:9L87qMe7ha8J a rdfs:Resource ;
+    rdfs:label "Rime di m. Alessandro Lionardi" ;
+    <> adi:EoKz54c6NJUK,
+        "1547" ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE045607>,
+        <https://repim.itatti.harvard.edu/resource/?uri=http://repim.unibo.it/resource/BOOK/004840010> ;
+    dcterms:title "Rime di m. Alessandro Lionardi gentil'huomo padouano. La uita il fine, e'l di loda la sera" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:krJNW7CuZmu4 ;
+    wdt:P31 adi:2jTZtcMb8cpv ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

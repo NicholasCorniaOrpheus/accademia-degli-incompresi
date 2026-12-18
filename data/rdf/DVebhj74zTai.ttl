@@ -1,0 +1,42 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:DVebhj74zTai-CSWMooKd2q8H a rdf:Statement ;
+    bf:Role adi:CgtXMynJGovX ;
+    rdf:object adi:NLQthSrGSee9 ;
+    rdf:predicate <> ;
+    rdf:subject adi:DVebhj74zTai .
+
+adi:DVebhj74zTai-VC6naRuAcF4N a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=zghJrHeP2gsC> ;
+    dcterms:publisher adi:b2UXqeEpLrkS ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Ndd9954687ec346499bb261da5e683a36" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:DVebhj74zTai ;
+    schema:datePublished "1544" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE026949> .
+
+adi:DVebhj74zTai-fpe4ohGfiRTn a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:NTXVtd24wHkv ;
+    rdf:predicate <> ;
+    rdf:subject adi:DVebhj74zTai .
+
+adi:DVebhj74zTai a rdfs:Resource ;
+    rdfs:label "Della vera tranquillità dell'animo" ;
+    <> adi:NLQthSrGSee9,
+        adi:NTXVtd24wHkv,
+        "1544" ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE026949> ;
+    dcterms:title "Della vera tranquillità dell'animo. Opera utilissima, & nuouamente composta dalla illustrissima signora la signora Isabella Sforza" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:9FDosdrMeGwh ;
+    wdt:P31 adi:FoqX9WfTveaZ ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

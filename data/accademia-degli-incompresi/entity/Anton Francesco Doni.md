@@ -7,6 +7,7 @@ identifier:
 described_by_source:
   - "[[(Girotto 2017)]]"
   - "[[(Masi 1999)]]"
+  - "[[(Corsaro 1999)]]"
 image:
 aliases:
 instance_of:
@@ -29,6 +30,10 @@ occupation:
   - value: "[[publisher]]"
   - value: "[[author]]"
 related_to:
+  - value: "[[Thomas More]]"
+    relationship: "[[translator]]"
+    reference:
+      - "[[(Corsaro 1999)]]"
 notable_work:
   - "[[Accademia dei Pellegrini]]"
 interested_in:

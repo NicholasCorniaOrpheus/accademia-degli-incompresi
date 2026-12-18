@@ -1,0 +1,45 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:BGrBUikWEMt7-AWB6FkpR2Fmr a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:HAf8z4Ck6tm2 ;
+    rdf:predicate <> ;
+    rdf:subject adi:BGrBUikWEMt7 .
+
+adi:BGrBUikWEMt7-RdsHD4yTU43m a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?vid=IBCR:BC000013622> ;
+    dcterms:publisher adi:Nrc7Q9qSQkVj ;
+    wdt:P291 adi:mT3aY8t7yatb ;
+    rdf:object "N9d612f9002fd4e4e94c2875bc46da20b" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:BGrBUikWEMt7 ;
+    schema:datePublished "1556" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE034636> .
+
+adi:BGrBUikWEMt7-apv2jVWJN9LF a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:7QMozPHrNbZc ;
+    rdf:predicate <> ;
+    rdf:subject adi:BGrBUikWEMt7 .
+
+adi:BGrBUikWEMt7 a rdfs:Resource ;
+    rdfs:label "Carlo Lenzoni In difesa della lingua fiorentina, et di Dante. Con le regole da far bella et numerosa la prosa" ;
+    <> adi:7QMozPHrNbZc,
+        adi:HAf8z4Ck6tm2,
+        "1556" ;
+    dc:subject adi:Rpi7M9nmjho7,
+        adi:Tq6xrgYWvUCg ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE034636> ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:hReeUxU4MvTW ;
+    wdt:P31 adi:FoqX9WfTveaZ,
+        adi:V8bNoGP49KUR ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

@@ -8,37 +8,37 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:NnGVQ9fniTzp-6qTPvbEhPoPQ a rdf:Statement ;
+adi:NnGVQ9fniTzp-84cfgW7sqbc6 a rdf:Statement ;
+    bf:Note "English translation: The Dodechedron of Fortune; or, the Exercise of a Quick Wit." ;
+    bf:electronicLocator <https://books.google.it/books?id=fYxmAAAAcAAJ> ;
+    wdt:P291 adi:2ndYJApSi6Xm ;
+    rdf:object "N8544a5bdfaa242fea20338c924689c96" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:NnGVQ9fniTzp ;
+    schema:datePublished "1613" .
+
+adi:NnGVQ9fniTzp-LqMx9itiCeu6 a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10163854> ;
     bf:heldBy adi:7zL92j8iLfbj ;
     wdt:P291 adi:64m48iDXC7Fc ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10163854/manifest> ;
-    rdf:object "N165e029472b5464ab2ffc635f701d3ce" ;
+    rdf:object "N63ce8dfb7fb14e77b3ba05087d896650" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:NnGVQ9fniTzp ;
     schema:datePublished "1560" ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb10163854> .
 
-adi:NnGVQ9fniTzp-b8tcAuqavod9 a rdf:Statement ;
+adi:NnGVQ9fniTzp-TrogBsiZtigP a rdf:Statement ;
     bf:Note "2nd edition." ;
     bf:electronicLocator <https://gallica.bnf.fr/ark:/12148/bpt6k1510950n> ;
     bf:heldBy adi:3ErfQUUd3DzH ;
     wdt:P291 adi:64m48iDXC7Fc ;
     wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1510950n/manifest.json> ;
-    rdf:object "N2e7e17954b8248e9a588668628d3fa72" ;
+    rdf:object "Ndca5135e36574dc495cb8ca6ac0c3cfb" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:NnGVQ9fniTzp ;
     schema:datePublished "1577" ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb306502318> .
-
-adi:NnGVQ9fniTzp-g5t2kZh246sS a rdf:Statement ;
-    bf:Note "English translation: The Dodechedron of Fortune; or, the Exercise of a Quick Wit." ;
-    bf:electronicLocator <https://books.google.it/books?id=fYxmAAAAcAAJ> ;
-    wdt:P291 adi:2ndYJApSi6Xm ;
-    rdf:object "N8c93277b6199414481ca39770b930047" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:NnGVQ9fniTzp ;
-    schema:datePublished "1613" .
 
 adi:NnGVQ9fniTzp a rdfs:Resource ;
     rdfs:label "Le plaisant jeu du dodechedron de fortune" ;

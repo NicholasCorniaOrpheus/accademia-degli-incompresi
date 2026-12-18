@@ -5,6 +5,7 @@ description:
 identifier:
   - http://www.wikidata.org/entity/Q296272
 described_by_source:
+  - "[[(Corsaro 1999)]]"
 image:
 aliases:
   - Flagello dei principi
@@ -12,6 +13,12 @@ instance_of:
   - "[[human]]"
 gender: "[[male]]"
 work_location:
+  - value: "[[Venezia]]"
+    reference:
+      - "[[(Procaccioli 1999)]]"
+  - value: "[[Roma]]"
+    reference:
+      - "[[(Procaccioli 1999)]]"
 member_of:
   - value: "[[Accademia Veniera]]"
     reference:

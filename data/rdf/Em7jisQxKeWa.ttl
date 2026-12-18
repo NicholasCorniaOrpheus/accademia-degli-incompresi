@@ -8,32 +8,32 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:Em7jisQxKeWa-Bi4JCkEQ3aWP a rdf:Statement ;
+adi:Em7jisQxKeWa-6nhHn6aUYQ2E a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:8DHp6Ep9JgBU ;
+    rdf:predicate <> ;
+    rdf:subject adi:Em7jisQxKeWa .
+
+adi:Em7jisQxKeWa-ABiRXpm8wEmf a rdf:Statement ;
     bf:electronicLocator <https://gallica.bnf.fr/ark:/12148/bpt6k1910335> ;
     bf:heldBy adi:3ErfQUUd3DzH ;
     wdt:P291 adi:edLFhkc6mVw6 ;
     wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1910335v/manifest.json> ;
-    rdf:object "Nf47efbe60e394e7e8ddd71953be96725" ;
+    rdf:object "N385e02c0b60e4c43bd68de2630d9908d" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:Em7jisQxKeWa ;
     schema:datePublished "1549" ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb30006765b> .
 
-adi:Em7jisQxKeWa-HvPuRFfMjBtf a rdf:Statement ;
+adi:Em7jisQxKeWa-NvbePgooXtXd a rdf:Statement ;
     bf:electronicLocator <https://books.google.be/books?id=kHoBbVOWSIMC> ;
     dcterms:publisher adi:4FVNQkPWfK4J ;
     wdt:P291 adi:edLFhkc6mVw6 ;
-    rdf:object "N7e6bdac495a04ca8818d56d6e16761ce" ;
+    rdf:object "N14401eba995f499ab86683ffae816868" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:Em7jisQxKeWa ;
     schema:datePublished "1549" ;
     schema:url <https://edit16.iccu.sbn.it/titolo/CNCE000607> .
-
-adi:Em7jisQxKeWa-SvEn3wRSDwDA a rdf:Statement ;
-    bf:Role adi:FEP2RHUGTuJR ;
-    rdf:object adi:8DHp6Ep9JgBU ;
-    rdf:predicate <> ;
-    rdf:subject adi:Em7jisQxKeWa .
 
 adi:Em7jisQxKeWa a rdfs:Resource ;
     rdfs:label "Girone il cortese di Luigi Alamanni" ;

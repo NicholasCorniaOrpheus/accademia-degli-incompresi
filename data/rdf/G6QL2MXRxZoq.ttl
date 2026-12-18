@@ -1,0 +1,55 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix pdc: <http://postdata.linhd.uned.es/ontology/postdata-core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:G6QL2MXRxZoq-H3VFB23sdETv a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:C4NXw8vEgx8e ;
+    rdf:predicate <> ;
+    rdf:subject adi:G6QL2MXRxZoq .
+
+adi:G6QL2MXRxZoq-fCfa9nMfZJha a rdf:Statement ;
+    rdf:object adi:bRqdpD8sTy88 ;
+    rdf:predicate <> ;
+    rdf:subject adi:G6QL2MXRxZoq ;
+    ns1:P304 "103" ;
+    ns1:P958 "Gaspara Stampa" .
+
+adi:G6QL2MXRxZoq a rdfs:Resource ;
+    rdfs:label "Voi vi partit Conte, & io qual soglio" ;
+    <> adi:C4NXw8vEgx8e,
+        adi:bRqdpD8sTy88 ;
+    pdc:poeticType adi:nJ46mYz7ym9T ;
+    pdc:text """Voi vi partite Conte, & io qual soglio,
+Mi rimango di duol preda, e di Morte,
+E questo, o quello ingiurioso, e forte
+Userà contra me l'usato orgoglio.
+
+Né potrò farmi a' colpi loro scoglio,
+Non havendo con me chi mi conforte
+Il vostro viso, e le due fide scorte,
+Che ne' perigli per iscudo toglio.
+
+Deh foss'io certa almen, che di due cose
+Seguisse l'una; o voi tornaste presto,
+O fossero anche in voi fiamme amorose.
+
+Che mi sarebbe schermo, e quello, e questo
+In far meno l'assentie mie penose,
+E'l vostro dipartir meno molesto.""" ;
+    dc:description "The author laments the departure of her husband, seeking some  defense against the painful feeling of separation." ;
+    dc:subject adi:HXwdX5qkqNv6 ;
+    dcterms:type "PoeticWork" ;
+    wdt:P31 adi:jAqiUUC7GsgE ;
+    wdt:P870 adi:Rpi7M9nmjho7 ;
+    ns1:P180 adi:jyKrsXKP4Dox,
+        adi:kk4X4hY9rfnU,
+        adi:nvrW4RmfLacv ;
+    ns1:P2551 adi:NtX3nd34H3Wn .
+

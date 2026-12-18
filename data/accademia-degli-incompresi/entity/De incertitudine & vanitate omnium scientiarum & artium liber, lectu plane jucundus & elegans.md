@@ -6,6 +6,7 @@ identifier:
   - https://edit16.iccu.sbn.it/titolo/CNCE000550
 described_by_source:
   - "[[(Gigliucci 1999)]]"
+  - "[[(Procaccioli 1999)]]"
 image: De incertitudine & vanitate omnium scientiarum & artium liber, lectu plane jucundus & elegans
 aliases:
   - L'Agrippa Arrigo Cornelio Agrippa Della vanita delle scienze, tradotto per Lodouico Domenichi

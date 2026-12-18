@@ -17,6 +17,7 @@ member_of:
   - value: "[[Accademia dei Lincei di Roma]]"
     reference:
       - "[[Italian Academies Database]]"
+      - "[[(Clericuzio 2005)]]"
 occupation:
 related_to:
 notable_work:

@@ -1,0 +1,35 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.wikidata.org/entity/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:nxKr8DXPp5ka-842JfFKkz3Y4 a rdf:Statement ;
+    bf:heldBy adi:ax9MhV3Kc6At ;
+    rdf:object "9207" ;
+    rdf:predicate <> ;
+    rdf:subject adi:nxKr8DXPp5ka .
+
+adi:nxKr8DXPp5ka-EdJkGuV7wqNN a rdf:Statement ;
+    dcterms:references adi:ax9MhV3Kc6At ;
+    rdf:object adi:F8egNqUdzx3A ;
+    rdf:predicate <> ;
+    rdf:subject adi:nxKr8DXPp5ka .
+
+adi:nxKr8DXPp5ka a rdfs:Resource ;
+    rdfs:label "Bernardino Tomitano" ;
+    <> adi:6JKjMpUiERee,
+        adi:7mWesfkGiygJ,
+        adi:AkBoSVJHEEqH,
+        adi:F8egNqUdzx3A,
+        adi:Rpi7M9nmjho7,
+        adi:SkejS2gdGAbh ;
+    dcterms:identifier ns1:Q3638733 ;
+    dcterms:type "Agent" ;
+    wdt:P31 adi:7QQEUQkpdvkV ;
+    ns1:P800 adi:R94hTZXAe5SL ;
+    schema:gender adi:8UjQ7UabobgD .
+

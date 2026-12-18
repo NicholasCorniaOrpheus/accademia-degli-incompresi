@@ -5,6 +5,9 @@ instance_of:
 gender: "[[male]]"
 work_location:
 member_of:
+  - value: "[[Accademia degli Incauti di Napoli]]"
+    reference:
+      - "[[Italian Academies Database]]"
 occupation:
   - value: "[[composer]]"
 related_to:

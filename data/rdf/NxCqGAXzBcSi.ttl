@@ -1,0 +1,36 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:NxCqGAXzBcSi-Aue8sZha4rt9 a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:3mAz8wmT77NF ;
+    rdf:predicate <> ;
+    rdf:subject adi:NxCqGAXzBcSi .
+
+adi:NxCqGAXzBcSi-fYkj66xcNP52 a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=GJUBPcYSAyQC> ;
+    dcterms:publisher adi:Mmzswy5gtfVS ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N9236cc57e92a4ee4973912895ce70a25" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:NxCqGAXzBcSi ;
+    schema:datePublished "1530" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE005002> .
+
+adi:NxCqGAXzBcSi a rdfs:Resource ;
+    rdfs:label "Rime di m. Pietro Bembo" ;
+    <> adi:3mAz8wmT77NF,
+        "1530" ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE005002>,
+        <https://repim.itatti.harvard.edu/resource/?uri=http://repim.unibo.it/resource/BOOK/LIB00000778> ;
+    dcterms:title "Rime di m. Pietro Bembo" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:krJNW7CuZmu4 ;
+    wdt:P31 adi:2jTZtcMb8cpv ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

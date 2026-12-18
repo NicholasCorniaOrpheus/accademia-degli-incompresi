@@ -1,37 +1,52 @@
 @prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:RYgwWvCbEmKy-J47E8yDSeLXm a rdf:Statement ;
+adi:RYgwWvCbEmKy-5bqAyYNtfTFD a rdf:Statement ;
+    bf:Note "Volume 2" ;
+    bf:electronicLocator <https://books.google.be/books?id=flkhdrGKt4EC> ;
     dcterms:publisher adi:QTdxXEAT2EFy ;
     wdt:P291 adi:edLFhkc6mVw6 ;
-    rdf:object "N09ee59a63b4e45d796e92a6f4e7f3b64" ;
+    rdf:object "N6fb90ce1d04048acadeaf77b1d630f8c" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:RYgwWvCbEmKy ;
     schema:datePublished "1602" ;
     schema:url <http://id.sbn.it/bid/LO1E001434> .
 
-adi:RYgwWvCbEmKy-Vp3ygZWUxKH5 a rdf:Statement ;
+adi:RYgwWvCbEmKy-9949ULfb5iPi a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:msaShVwusGue ;
     rdf:predicate <> ;
     rdf:subject adi:RYgwWvCbEmKy .
 
-adi:RYgwWvCbEmKy-aTveVZT6gcc8 a rdf:Statement ;
+adi:RYgwWvCbEmKy-N3hDdeiBCUDQ a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:FunxZXZiph3r ;
     rdf:predicate <> ;
     rdf:subject adi:RYgwWvCbEmKy .
+
+adi:RYgwWvCbEmKy-RmLyxQMBjs9q a rdf:Statement ;
+    bf:Note "Volume 1" ;
+    bf:electronicLocator <https://books.google.be/books?id=JEXbCkKpDEAC> ;
+    dcterms:publisher adi:QTdxXEAT2EFy ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "Naff7777bad5d4a6d9def5d6559968874" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:RYgwWvCbEmKy ;
+    schema:datePublished "1602" ;
+    schema:url <http://id.sbn.it/bid/LO1E001434> .
 
 adi:RYgwWvCbEmKy a rdfs:Resource ;
     rdfs:label "Rime di Gio. Battista Marino, amorose, marittime, boscherecce, heroiche, lugubri, morali, sacre, & varie" ;
     <> adi:FunxZXZiph3r,
         adi:msaShVwusGue,
         "1602" ;
+    dc:subject adi:Jn2SrMsbo8RA ;
     dcterms:identifier <http://id.sbn.it/bid/LO1E001434>,
         <https://lyra.unil.ch/books/160> ;
     dcterms:title "Rime di Gio. Battista Marino, amorose, marittime, boscherecce, heroiche, lugubri, morali, sacre, & varie. Parte prima." ;

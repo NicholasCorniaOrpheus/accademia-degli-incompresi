@@ -6,20 +6,20 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:UpNUpRqtonTK-HGwJ8QwT5JGQ a rdf:Statement ;
+adi:UpNUpRqtonTK-H7F7Q6ezmeL5 a rdf:Statement ;
+    bf:electronicLocator <https://books.google.be/books?id=ZQI4KhpLdgEC> ;
+    dcterms:publisher adi:QgzANxntwmqg ;
+    wdt:P291 adi:RFFMqXMnRXik ;
+    rdf:object "N9991236e8403470c83c2f7d93ea47db2" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:UpNUpRqtonTK ;
+    schema:url <http://id.sbn.it/bid/SBLE000475> .
+
+adi:UpNUpRqtonTK-kMiqyQK5Bk47 a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:Fas4LiyE5uzU ;
     rdf:predicate <> ;
     rdf:subject adi:UpNUpRqtonTK .
-
-adi:UpNUpRqtonTK-hPmPGxHTRreu a rdf:Statement ;
-    bf:electronicLocator <https://books.google.be/books?id=ZQI4KhpLdgEC> ;
-    dcterms:publisher adi:QgzANxntwmqg ;
-    wdt:P291 adi:RFFMqXMnRXik ;
-    rdf:object "N2863d7a395294ae8aff3df7a3e6e5a3d" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:UpNUpRqtonTK ;
-    schema:url <http://id.sbn.it/bid/SBLE000475> .
 
 adi:UpNUpRqtonTK a rdfs:Resource ;
     rdfs:label "Rime d'Isabella Andreini padovana comica Gelosa" ;

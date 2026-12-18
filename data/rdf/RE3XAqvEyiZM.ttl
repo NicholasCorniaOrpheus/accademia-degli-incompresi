@@ -7,15 +7,16 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:RE3XAqvEyiZM-2kRm3HKPfiiZ a rdf:Statement ;
-    dcterms:references adi:ax9MhV3Kc6At ;
-    rdf:object adi:NHx6kTUABgvu ;
+adi:RE3XAqvEyiZM-8pNkeKFpFTM2 a rdf:Statement ;
+    bf:heldBy adi:ax9MhV3Kc6At ;
+    rdf:object "16104" ;
     rdf:predicate <> ;
     rdf:subject adi:RE3XAqvEyiZM .
 
-adi:RE3XAqvEyiZM-itTNQvCtryUJ a rdf:Statement ;
-    bf:heldBy adi:ax9MhV3Kc6At ;
-    rdf:object "16104" ;
+adi:RE3XAqvEyiZM-ifFPB5DmQkuB a rdf:Statement ;
+    dcterms:references adi:MZXypUcEkwv4,
+        adi:ax9MhV3Kc6At ;
+    rdf:object adi:NHx6kTUABgvu ;
     rdf:predicate <> ;
     rdf:subject adi:RE3XAqvEyiZM .
 
@@ -27,6 +28,7 @@ adi:RE3XAqvEyiZM a rdfs:Resource ;
         adi:d7GAFF5Z8c9T ;
     dcterms:identifier <http://www.wikidata.org/entity/Q1867806> ;
     dcterms:type "Agent" ;
+    wdt:P1343 adi:MZXypUcEkwv4 ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     skos:altLabel "Ludovico Dolce" ;
     schema:gender adi:8UjQ7UabobgD .

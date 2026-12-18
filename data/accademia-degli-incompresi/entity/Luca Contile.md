@@ -5,6 +5,7 @@ description:
 identifier:
   - http://www.wikidata.org/entity/Q3838086
 described_by_source:
+  - "[[(Fenlon 2002)]]"
 image:
 aliases:
 instance_of:
@@ -16,6 +17,7 @@ member_of:
   - value: "[[Accademia Veneziana]]"
     reference:
       - "[[Italian Academies Database]]"
+      - "[[(Fenlon 2002)]]"
   - value: "[[Accademia delle Virtù di Roma]]"
     reference:
       - "[[(Moroncini 2017)]]"

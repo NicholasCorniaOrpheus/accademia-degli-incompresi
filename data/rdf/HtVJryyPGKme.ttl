@@ -5,20 +5,29 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:HtVJryyPGKme-mcPrAitqkZG2 a rdf:Statement ;
+adi:HtVJryyPGKme-QXPjVPkQZGWD a rdf:Statement ;
     rdf:object adi:G3PLSWm65qmw ;
     rdf:predicate <> ;
     rdf:subject adi:HtVJryyPGKme ;
     schema:OrganizationRole adi:VQtqbRoGY6GZ .
+
+adi:HtVJryyPGKme-gV4HQun33UhY a rdf:Statement ;
+    dcterms:references adi:MZXypUcEkwv4 ;
+    rdf:object adi:WvTteUPEscDk ;
+    rdf:predicate <> ;
+    rdf:subject adi:HtVJryyPGKme .
 
 adi:HtVJryyPGKme a rdfs:Resource ;
     rdfs:label "Domenico Venier" ;
     <> adi:DZKAs4KqUG7k,
         adi:G3PLSWm65qmw,
         adi:NHx6kTUABgvu,
+        adi:WvTteUPEscDk,
         adi:edLFhkc6mVw6 ;
     dcterms:identifier <http://www.wikidata.org/entity/Q55887562> ;
     dcterms:type "Agent" ;
+    wdt:P1343 adi:MZXypUcEkwv4,
+        adi:j36dWPjfCy9b ;
     wdt:P31 adi:7QQEUQkpdvkV ;
     schema:gender adi:8UjQ7UabobgD .
 

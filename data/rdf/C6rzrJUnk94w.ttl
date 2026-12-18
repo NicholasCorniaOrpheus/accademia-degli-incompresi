@@ -1,0 +1,37 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:C6rzrJUnk94w-Rc5npzqB7PSW a rdf:Statement ;
+    bf:heldBy adi:ax9MhV3Kc6At ;
+    rdf:object "9246" ;
+    rdf:predicate <> ;
+    rdf:subject adi:C6rzrJUnk94w .
+
+adi:C6rzrJUnk94w-XubRZqeHqmR9 a rdf:Statement ;
+    dcterms:references adi:MZXypUcEkwv4 ;
+    rdf:object adi:G3PLSWm65qmw ;
+    rdf:predicate <> ;
+    rdf:subject adi:C6rzrJUnk94w ;
+    schema:OrganizationRole adi:VQtqbRoGY6GZ .
+
+adi:C6rzrJUnk94w-hzjGvsALiTdo a rdf:Statement ;
+    dcterms:references adi:MZXypUcEkwv4 ;
+    rdf:object adi:NHx6kTUABgvu ;
+    rdf:predicate <> ;
+    rdf:subject adi:C6rzrJUnk94w .
+
+adi:C6rzrJUnk94w a rdfs:Resource ;
+    rdfs:label "Federico Badoer" ;
+    <> adi:9SP9yq5BpvBd,
+        adi:G3PLSWm65qmw,
+        adi:NHx6kTUABgvu,
+        adi:edLFhkc6mVw6 ;
+    dcterms:type "Agent" ;
+    wdt:P31 adi:7QQEUQkpdvkV ;
+    schema:gender adi:8UjQ7UabobgD .
+

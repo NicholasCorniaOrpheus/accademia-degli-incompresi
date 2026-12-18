@@ -15,6 +15,12 @@ instance_of:
 title: Le imagini del tempio della signora donna Giouanna Aragona, dialogo di m. Giuseppe Betussi
 inception:
 has_version:
+  - external_source: https://books.google.it/books?id=PGjYPO51jtEC
+    place_of_publication:
+      - "[[Firenze]]"
+    publication_date: 1556
+    permalink: https://edit16.iccu.sbn.it/titolo/CNCE005674
+    publisher: "[[Lorenzo Torrentino]]"
   - permalink: https://edit16.iccu.sbn.it/titolo/CNCE005675
     place_of_publication:
       - "[[Venezia]]"
@@ -36,4 +42,6 @@ subject:
   - "[[literary host]]"
 has_part:
 based_on:
+depicts:
+  - "[[Laudomia Forteguerri-Petrucci]]"
 ---

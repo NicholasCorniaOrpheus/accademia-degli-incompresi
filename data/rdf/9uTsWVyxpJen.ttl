@@ -8,19 +8,19 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:9uTsWVyxpJen-5gTEnKAhN5yT a rdf:Statement ;
+adi:9uTsWVyxpJen-JYXaQsbkRvrD a rdf:Statement ;
+    bf:electronicLocator <https://www.marianotomatis.it/biblioteca/repository/PAR1633.pdf> ;
+    wdt:P291 adi:mT3aY8t7yatb ;
+    rdf:object "N1c1a244e7e804aa3a81812f0dfc94898" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:9uTsWVyxpJen ;
+    schema:datePublished "1633" .
+
+adi:9uTsWVyxpJen-VmTZ3VHzVdXY a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:LxBVkDpMhnnt ;
     rdf:predicate <> ;
     rdf:subject adi:9uTsWVyxpJen .
-
-adi:9uTsWVyxpJen-7mcwb5yZT2ZF a rdf:Statement ;
-    bf:electronicLocator <https://www.marianotomatis.it/biblioteca/repository/PAR1633.pdf> ;
-    wdt:P291 adi:mT3aY8t7yatb ;
-    rdf:object "Nbaeadc45fd03441e8d53407182a35463" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:9uTsWVyxpJen ;
-    schema:datePublished "1633" .
 
 adi:9uTsWVyxpJen a rdfs:Resource ;
     rdfs:label "Le finte sorti d'Innocentio Paribona" ;

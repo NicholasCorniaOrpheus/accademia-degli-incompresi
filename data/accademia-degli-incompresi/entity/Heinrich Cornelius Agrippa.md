@@ -11,7 +11,16 @@ member_of:
 occupation:
   - value: "[[philosopher]]"
 related_to:
+  - value: "[[Pietro Aretino]]"
+    relationship: "[[artistic legacy]]"
+    reference:
+      - "[[(Procaccioli 1999)]]"
+  - value: "[[Ortensio Lando]]"
+    relationship: "[[artistic legacy]]"
+    reference:
+      - "[[(Procaccioli 1999)]]"
 notable_work:
+  - "[[De incertitudine & vanitate omnium scientiarum & artium liber, lectu plane jucundus & elegans]]"
 interested_in:
   - value: "[[hermeticism]]"
   - value: "[[science]]"

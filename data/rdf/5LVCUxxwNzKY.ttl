@@ -7,24 +7,24 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-adi:5LVCUxxwNzKY-7Zg7TgB9umJf a rdf:Statement ;
+adi:5LVCUxxwNzKY-752YWb6WXbVz a rdf:Statement ;
+    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb11272586> ;
+    bf:heldBy adi:7zL92j8iLfbj ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11272586/manifest> ;
+    rdf:object "N140b64c3503446679d9717a2d5bf12d4" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:5LVCUxxwNzKY ;
+    schema:datePublished "1606" .
+
+adi:5LVCUxxwNzKY-HTPZrYSxdHXS a rdf:Statement ;
     bf:Role adi:FEP2RHUGTuJR ;
     rdf:object adi:Z82T9imudX3e ;
     rdf:predicate <> ;
     rdf:subject adi:5LVCUxxwNzKY .
 
-adi:5LVCUxxwNzKY-G2K9N68iuB6U a rdf:Statement ;
+adi:5LVCUxxwNzKY-KH9idWuLzGVL a rdf:Statement ;
     bf:electronicLocator <https://sourcelibrary.org/book/de-occultis-literarum-notis-secret-writing-porta/page/695937333b43cb6630c91e72> ;
-    rdf:object "N193442b88acb4a1fb3ed9c86c19beb06" ;
-    rdf:predicate dcterms:hasVersion ;
-    rdf:subject adi:5LVCUxxwNzKY ;
-    schema:datePublished "1606" .
-
-adi:5LVCUxxwNzKY-aK9Tv34zZYZX a rdf:Statement ;
-    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb11272586> ;
-    bf:heldBy adi:7zL92j8iLfbj ;
-    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11272586/manifest> ;
-    rdf:object "N5574afe6c23846e8afbb1048d8ee5e4b" ;
+    rdf:object "N43b493a4aa1245bfa81629c2acb575f5" ;
     rdf:predicate dcterms:hasVersion ;
     rdf:subject adi:5LVCUxxwNzKY ;
     schema:datePublished "1606" .

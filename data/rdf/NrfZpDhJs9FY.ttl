@@ -1,0 +1,38 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:NrfZpDhJs9FY-YWEQpBvTtATa a rdf:Statement ;
+    bf:electronicLocator <https://books.google.it/books?id=U0eFgFGXHxUC> ;
+    dcterms:publisher adi:b2UXqeEpLrkS ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N5f91d20408fe452786ddc05d18228328" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:NrfZpDhJs9FY ;
+    schema:datePublished "1505" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE004986> .
+
+adi:NrfZpDhJs9FY-nvgD8qNtiGKy a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:3mAz8wmT77NF ;
+    rdf:predicate <> ;
+    rdf:subject adi:NrfZpDhJs9FY .
+
+adi:NrfZpDhJs9FY a rdfs:Resource ;
+    rdfs:label "Gli Asolani di messer Pietro Bembo" ;
+    <> adi:3mAz8wmT77NF,
+        "1505" ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE004986>,
+        <https://repim.itatti.harvard.edu/resource/?uri=http://repim.unibo.it/resource/BOOK/LIBX00010701> ;
+    dcterms:title "Gli Asolani di messer Pietro Bembo" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:GTHf5BcRVPMA,
+        adi:dL2X9Z4URcNU,
+        adi:krJNW7CuZmu4 ;
+    wdt:P31 adi:8s6nPidcEXTz ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+

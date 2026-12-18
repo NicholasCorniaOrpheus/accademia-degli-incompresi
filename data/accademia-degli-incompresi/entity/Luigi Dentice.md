@@ -1,0 +1,27 @@
+---
+class: Agent
+label:
+description:
+identifier:
+  - http://www.wikidata.org/entity/Q3839582
+described_by_source:
+  - "[[(Larson 1983)]]"
+image:
+aliases:
+instance_of:
+  - "[[human]]"
+gender: "[[male]]"
+work_location:
+  - value: "[[Napoli]]"
+member_of:
+  - value: "[[Accademia dei Sereni di Napoli]]"
+    reference:
+      - "[[(Larson 1983)]]"
+occupation:
+  - value: "[[composer]]"
+related_to:
+notable_work:
+interested_in:
+catalog_identifier:
+present_in_work:
+---

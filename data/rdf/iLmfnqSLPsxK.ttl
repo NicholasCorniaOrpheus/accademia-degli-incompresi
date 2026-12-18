@@ -1,0 +1,46 @@
+@prefix adi: <https://nicholascorniaorpheus.github.io/accademia-degli-incompresi/entity/> .
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+adi:iLmfnqSLPsxK-CwEkyEuZQV6k a rdf:Statement ;
+    bf:Note "Unknown publisher" ;
+    bf:electronicLocator <https://books.google.it/books?id=h9pJ6HS087kC> ;
+    wdt:P291 adi:edLFhkc6mVw6 ;
+    rdf:object "N0aa322e17d7b4fa8ac3146a59ea1f7ca" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:iLmfnqSLPsxK ;
+    schema:datePublished "1544" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE023179> .
+
+adi:iLmfnqSLPsxK-Lz8FqfbR5j8j a rdf:Statement ;
+    wdt:P291 adi:FzS4CPzkMkJY ;
+    rdf:object "N3c8d24dc5009488f85307c9d773cc11e" ;
+    rdf:predicate dcterms:hasVersion ;
+    rdf:subject adi:iLmfnqSLPsxK ;
+    schema:datePublished "1543" ;
+    schema:url <https://edit16.iccu.sbn.it/titolo/CNCE053488> .
+
+adi:iLmfnqSLPsxK-PpyX9cf3nNkj a rdf:Statement ;
+    bf:Role adi:FEP2RHUGTuJR ;
+    rdf:object adi:NTXVtd24wHkv ;
+    rdf:predicate <> ;
+    rdf:subject adi:iLmfnqSLPsxK .
+
+adi:iLmfnqSLPsxK a rdfs:Resource ;
+    rdfs:label "Paradossi cioè, sententie fuori del comun parere" ;
+    <> adi:NTXVtd24wHkv,
+        "1543" ;
+    dc:subject adi:EAJhF5MxB36o,
+        adi:iWMn6FHJ2W74 ;
+    dcterms:identifier <https://edit16.iccu.sbn.it/titolo/CNCE053488> ;
+    dcterms:title "Paradossi cioè, sententie fuori del comun parere nouellamente venute in luce, opra non men dotta, che piaceuole, et in due parti separata" ;
+    dcterms:type "Book" ;
+    wdt:P1343 adi:9FDosdrMeGwh ;
+    wdt:P31 adi:EAJhF5MxB36o ;
+    wdt:P870 adi:Rpi7M9nmjho7 .
+
